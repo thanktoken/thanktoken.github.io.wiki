@@ -12,7 +12,7 @@ It works using the following principles:
 * For each link:ThankToken[] the correpsonding link:ThankTransaction[]s build a crypto-chain and audit-trail of the token. The current owner is the 
 * A link:ThankToken[] has a currency. According to the currency the creation and value calculation can differ.
 * The default currency is _Thanks_ and is created per person as basic income, community income and environment fund. It slowly looses its value over time based on a fixed negative interest per day (demurage).
-* Using specific transactions a link:ThankToken[] can be split into or merged with other link:ThankToken[]s. This supports transferal of small amount of value ("micro-payment") as well as reducing waste (storage, bandwidth and computing power).
+* Using specific transactions a link:ThankToken[] can be link:ThankMessageTokenSplit[split] into or link:ThankMessageTokenMerge[merged] with other link:ThankToken[]s. This supports transferal of small amount of value ("micro-payment") as well as reducing waste (storage, bandwidth and computing power).
 
 == Crypto-Currencies
 There are many different link:CryptoCurrencies[crypto-currencies] already available. Here we want to give arguments and benefits of link:ThankToken[]s. This is not intended as criticism to or competition with other link:CryptoCurrencies[crypto-currencies] that have other advantages and also inspired this project.
