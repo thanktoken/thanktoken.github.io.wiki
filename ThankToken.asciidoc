@@ -1,0 +1,32 @@
+= ThankToken
+
+A ThankToken is used to represent an atomic initial amount of a specific currenry. It consists of a header and a list of link:ThankTransaction[transactions].
+The header has the following format:
+
+* *`v` (version)*: the version of the token. Sequentially increased when new algorithms or formats come out.
+* *`a` (amount)*: the initial and atomic amount for the value of the token (e.g. 0.01 or 1000).
+* *`c` (currency)*: the currency of the token. `Thanks` by default. May also be `Vote` or another currency.
+* *`ts` (timestamp)*: the timestamp with nanosecond precision when the token was created in UTC (e.g. "20151231T235959.9999Z").
+* *`loc` (location)*: the location where the token was created (e.g. `DE/HE/6412`).
+* *`tgt` (target)*: the link:ThankTarget[] this token was created for.
+* *`rcp` (recipient)*: the public key of the creator and inital recipient
+* *`sig` (signature)*: the signature of this token. Build by hashing all other values in the given order and encrypting this hash with the private key of the creator (corresponding to the public key from the `creator` field).
+
+For each ThankToken a list of link:ThankTransaction[]s is stored. Whenever the ThankToken is transferred from one owner to the next a valid link:ThankTransaction[] is appended to the list. The current owner is defined by the last link:ThankTransaction[] in the list.
+
+== Value
+The actual value of a ThankToken is calculated by its currency using a fixed formula of the currency that everybody accepts and trusts. Therefore the value itself is typically not fixed.
+That formula is influenced by the time elapsed since the link:ThankToken[] was created and the number of transactions that have been performed. For `Thanks` the formula looks as following:
+
+[source]
+value(token) = token.header.amount*(retain^age(token.header.timestamp))-(txfee*token.transactions.size)
+
+With the following parameters:
+
+* +token.header.amount+ is the initial amount of the link:ThankToken[].
+* +token.header.timestamp+ is the creation timestamp of the link:ThankToken[].
+* +age(token.header.timestamp)+ is a function that determines the age of the token in days from its timestamp and the current date in UTC (stripping the date by truncating the time).
+* +retain+ is the daily retain factor (1-"demurrage per day") such as +0,9995+.
+* +txfee+ is 0.00000001 (the minimum value that can be represented)
+
+If you want a metaphor for this you can think of a link:ThankToken[] as a coin that erodes so its value decreases over time. So after one year (365 days) +1+ Thanks is worth +0.83314661+.
