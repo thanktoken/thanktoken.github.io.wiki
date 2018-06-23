@@ -10,6 +10,6 @@ A ThankTransaction is technically done as following:
 . The owner publishes the modified link:ThankToken[](s).
 . The new owner validates the received link:ThankToken[]s via the link:ThankValidation[] process.
 . The new owner typically verifies the received link:ThankToken[]s via the link:ThankVerification[] on the public ledger. This is optional in case you have a high trust on the person you received the link:ThankToken[] from and/or the amount is small enough.
-. If all transferred link:ThankToken[]s are valid and have the promised amount of link:ThankPoints[], the new owner accepts the transaction and hands over the goods in exchange.
+. If all transferred link:ThankToken[]s are valid and have the promised value, the new owner accepts the transaction and hands over the goods in exchange.
 
 The entire communication takes place via secured connections.
