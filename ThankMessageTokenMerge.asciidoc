@@ -1,0 +1,4 @@
+= Merge of a ThankToken
+
+.Merge
+image::https://thanktoken.github.io/img/Merge.svg["Merge", width="450"]
