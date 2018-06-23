@@ -1,0 +1,15 @@
+= ThankTransaction
+
+A ThankTransaction is the process of transferring a link:ThankToken[] from the current owner to a new owner.
+
+== ThankTransaction Procedure
+A ThankTransaction is technically done as following:
+
+. The new owner provides a public key to the current owner. He can generate a key pair for each transaction to stay anonymous. But he has to keep the private key at least until he as given away the last link:ThankToken[] of that transaction.
+. The current owner creates and appends a new ThankTransaction to the link:ThankToken[] using the public key of the new owner as recipient and a signature using the private key for his public key the link:ThankToken[] (previous recipient).
+. The owner publishes the modified link:ThankToken[](s).
+. The new owner validates the received link:ThankToken[]s via the link:ThankValidation[] process.
+. The new owner typically verifies the received link:ThankToken[]s via the link:ThankVerification[] on the public ledger. This is optional in case you have a high trust on the person you received the link:ThankToken[] from and/or the amount is small enough.
+. If all transferred link:ThankToken[]s are valid and have the promised amount of link:ThankPoints[], the new owner accepts the transaction and hands over the goods in exchange.
+
+The entire communication takes place via secured connections.
