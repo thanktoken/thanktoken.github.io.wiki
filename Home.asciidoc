@@ -6,7 +6,7 @@ This project aims to define a new bonus and trade system that brings freedom and
 
 It works using the following principles:
 
-* Atomic link:ThankToken[]s representing arbitrary value are stored in a public distributed and redundant store using cryptographic algorithms.
+* Atomic link:ThankToken[]s representing arbitrary value are stored in a public distributed and redundant ledger using cryptographic algorithms.
 * A link:ThankToken[] has a single owner at a point of time.
 * A link:ThankTransaction[] transfers a link:ThankToken[] from one owner to another. It therefore contains the public key of the new owner and is signed with the private key of the previous owner.
 * For each link:ThankToken[] the correpsonding link:ThankTransaction[]s build a crypto-chain and audit-trail of the token. The current owner is the recipient from the last link:ThankTransaction[] in the chain.
