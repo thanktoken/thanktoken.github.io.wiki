@@ -46,4 +46,28 @@ As you can guess there is some complexity in the clearing. However, as this is a
 ----
 But what if the customer does not trust the shop (e.g. in case of situation 3.)?
 ----
+
+=== Verification
 For additional transparency there is a service offered to everybody that allows to scan the QR code of a paper money note and then shows the current _holding period_ and _value_. You can use your smart-phone but there will also be anonymous devices like an ATM that can offer this service and also verify the authenticity features of the paper money. You may also use that to verify the change you get back from the shop. Paranoid users may additionally have an app or device to scan every incoming paper money that will manage the holding period and value offline without internet communication.
+
+=== Paper money as payment between individuals
+In order to pay between individual humans without an official shop involved there are the following options:
+
+1. Verification of the current paper money's value using the without paying the _natural decay_ (see above). In this case you need to find a combination of paper money notes that fit for an agreement on the deal. Apps can help you to simplify this. This way of trading is prohibited for official transactions like in shops.
+2. One person acts like a shop. He has all the required infrastructure and software (smartphone) to do the transaction officially. He will not be entirely anonymous in this case.
+3. Trust. The people are best friends. They do not care about the _natural decay_ and an absolute exact value of the payment.
+
+=== Micropayment
+There will be paper money for typical amounts like `1`, `2`, `5`, `10`, `20`, `50`. But how do we deal with small change? There will be no coins like in our current currencies. Instead there will be paper money with a value of `change`. This is anything with a value higher than `0` and less than `1`. Unlike the other paper money its _natural decay_ is not required to be payed when on a transaction.
+
+=== Trust
+The idea of crypto-currencies is to create trust via transparency and by avoiding a central instance you have to trust on. This can not properly be combined with paper money. Here you need a central instance that produces the paper money and manages all the accounts connected with the UUIDs and does the clearing via the official digital crypto-currency. People will have to trust that central instance and the paper money they produce.
+
+=== Why paper money?
+If we go for a fully digital crypto-currency with all its advantages why should we then care about legacy stuff like paper money? The answer is simple. Both approaches have their pros and cons. If you want to reach the maximum number of people with your crypto-currency you have to combine both worlds and let the people decide what to prefer and when. This way you will reach everyone:
+
+* the geeks and nerds
+* people that can not handle smartphones
+* people that want to stay as anonymous as possible
+* people that do not understand anything about crypto-currencies and better trust in paper than the internet (even though the paper will be somehow connected with the internet)
+* people that want to publish their payments and account balance on social media ;)
