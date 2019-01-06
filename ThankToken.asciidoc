@@ -7,7 +7,7 @@ The header has the following format:
 * *`a` (amount)*: the initial and atomic amount for the value of the token (e.g. 0.01 or 1000).
 * *`c` (currency)*: the currency of the token. `Thanks` by default. May also be `Vote` or another currency.
 * *`ts` (timestamp)*: the timestamp with nanosecond precision when the token was created in UTC (e.g. "20151231T235959.9999Z").
-* *`loc` (location)*: the location where the token was created (e.g. `DE/HE/6412`).
+* *`loc` (location)*: the link:ThankLocation[] where the token was created (e.g. `9F2C4M`).
 * *`tgt` (target)*: the link:ThankTarget[] this token was created for.
 * *`rcp` (recipient)*: the public key of the creator and inital recipient
 * *`sig` (signature)*: the signature of this token. Build by hashing all other values in the given order and encrypting this hash with the private key of the creator (corresponding to the public key from the `creator` field).
