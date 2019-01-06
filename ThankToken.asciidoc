@@ -1,3 +1,8 @@
+:toc: macro
+toc::[]
+:idprefix:
+:idseparator: -
+
 = ThankToken
 
 A ThankToken is used to represent an atomic initial amount of a specific currenry. It consists of a header and a list of link:ThankTransaction[transactions].
