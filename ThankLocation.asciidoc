@@ -1,3 +1,8 @@
+:toc: macro
+toc::[]
+:idprefix:
+:idseparator: -
+
 = ThankLocation
 
 Each thank token carries the `ThankLocation` where it was created. This is a rough geographical location where the  creator of the token is based and registered for his basic income.
