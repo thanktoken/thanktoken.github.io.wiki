@@ -5,7 +5,7 @@ toc::[]
 
 = ThankLocation
 
-Each thank token carries the `ThankLocation` where it was created. This is a rough geographical location where the  creator of the token is based and registered for his basic income.
+Each link:ThankToken[] carries the `ThankLocation` where it was created. This is a rough geographical location where the  creator of the token is based and registered for his basic income.
 
 == OLC
 The default location is determined and encoded as an https://de.wikipedia.org/wiki/Open_Location_Code[Open Location Code] (OLC). See also https://plus.codes/[plus.codes] for further details. 
