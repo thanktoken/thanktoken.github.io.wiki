@@ -29,3 +29,7 @@ With the following parameters:
 * +txfee+ is 0.00000001 (the minimum value that can be represented)
 
 If you want a metaphor for this you can think of a link:ThankToken[] as a coin that erodes so its value decreases over time. So after one year (365 days) +1+ Thanks is worth +0.83314661+.
+
+== Creation
+
+TODO
