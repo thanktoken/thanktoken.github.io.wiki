@@ -7,7 +7,7 @@ toc::[]
 
 Thanks is the default currency of link:ThankToken[]. It has the following aspects:
 
-* Its ref:value[value] increases over time
+* Its xref:value[value] increases over time
 * created per person as
 ** basic income
 ** community income
