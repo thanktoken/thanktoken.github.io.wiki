@@ -1,3 +1,8 @@
+:toc: macro
+toc::[]
+:idprefix:
+:idseparator: -
+
 = Thanks
 
 Thanks is the default currency of link:ThankToken[]. It has the following aspects:
@@ -7,3 +12,4 @@ Thanks is the default currency of link:ThankToken[]. It has the following aspect
 ** basic income
 ** community income
 ** ecology fund
+
