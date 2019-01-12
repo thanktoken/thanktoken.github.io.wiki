@@ -1,0 +1,8 @@
+:toc: macro
+toc::[]
+:idprefix:
+:idseparator: -
+
+= Sustainability Fund
+
+We are on our way to ruin our planet and thereby also ourselves with our current monetary system. With link:Thanks[] there will be lots of value or income generated for sustainability as fund. This means for each person there are continuously link:Thanks[] created that can only be used for sustainable projects (to plant trees, to take plastic out of the oceans, etc.). It is actually the same amount as the income of the entire government of the world by design. This simply means one thing: There is no more excuse not to save our planet!
