@@ -7,11 +7,8 @@ toc::[]
 
 Thanks is the default currency of link:ThankToken[]. It has the following aspects:
 
-* Its xref:value[value] increases over time
-* created per person as
-** basic income
-** community income
-** ecology fund
+* Its xref:value[value] decreases over time
+* Each person can continuously xref:creation[create] tokens according to strict rules.
 
 == Value
 The actual value of a ThankToken is calculated by its currency using a fixed formula of the currency that everybody accepts and trusts. Therefore the value itself is typically not fixed.
@@ -32,4 +29,27 @@ If you want a metaphor for this you can think of a link:ThankToken[] as a coin t
 
 == Creation
 
-TODO
+Each person creates new link:ThankToken[]s per day:
+
+* link:ThankTarget#p3[P3]: One link:ThankToken[] for link:PersonIncome[Person income]
+* link:ThankTarget#c0[C0]: One link:ThankToken[] for link:ComunityIncome[] of his link:ThankLocation#region[Region]
+* link:ThankTarget#c1[C1]: One link:ThankToken[] for link:ComunityIncome[] of his link:ThankLocation#area[Area]
+* link:ThankTarget#c2[C2]: One link:ThankToken[] for link:ComunityIncome[] of his link:ThankLocation#sector[Sector]
+* link:ThankTarget#s0[S0]: One link:ThankToken[] for link:SustainabilityFund[] of his link:ThankLocation#region[Region]
+* link:ThankTarget#s1[S1]: One link:ThankToken[] for link:SustainabilityFund[] of his link:ThankLocation#area[Area]
+* link:ThankTarget#s2[S2]: One link:ThankToken[] for link:SustainabilityFund[] of his link:ThankLocation#sector[Sector]
+
+The amount of these tokens is defined by the following table for an adult (person of the age of 18 years):
+
+[options="header"]
+|===
+|*Target*|*Amount/day*|*Amount/30 days*|*Amount/365 days*
+|P3      | 33.33333333|    999.99999999| 12166,66666545
+|C0      | 11.11111111|    333.33333333|  4055,55555515
+|C1      | 11.11111111|    333.33333333|  4055,55555515
+|C2      | 11.11111111|    333.33333333|  4055,55555515
+|S0      | 11.11111111|    333.33333333|  4055,55555515
+|S1      | 11.11111111|    333.33333333|  4055,55555515
+|S2      | 11.11111111|    333.33333333|  4055,55555515
+|*total* | 99.99999999|   2999,99999997| 36499,99999635
+|===
