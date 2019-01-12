@@ -2,7 +2,7 @@
 toc::[]
 = Thanks - a sustainable crypto-currency
 
-This project aims to define a new bonus and trade system that brings freedom and peace to the world. It was heavily inspired by http://gradido.net/[gradido]. It is designed to scale for a massive global usage and to be de-centralized combining existing and new concepts of crypto-currencies.
+This project aims to define a new bonus and trade system that brings freedom and peace to the world. It was heavily inspired by http://gradido.net/[gradido] and http://www.gleichgewichtsgeld.de/[Gleichgewichtsgeld]. It is designed to scale for a massive global usage and to be de-centralized combining existing and new concepts of crypto-currencies.
 
 It works using the following principles:
 
@@ -11,7 +11,7 @@ It works using the following principles:
 * A link:ThankTransaction[] transfers a link:ThankToken[] from one owner to another. It therefore contains the public key of the new owner and is signed with the private key of the previous owner.
 * For each link:ThankToken[] the correpsonding link:ThankTransaction[]s build a crypto-chain and audit-trail of the token. The current owner is the recipient from the last link:ThankTransaction[] in the chain.
 * A link:ThankToken[] has a currency. According to the currency the creation and value calculation can differ. This allows to reuse the same technological core for different currencies. Also _Vote_ is a currency that supports democratic decisions on the same protocol and technology.
-* The default currency is _Thanks_ and is created per person as basic income, community income and environment fund. It slowly looses its value over time based on a fixed negative interest per day (demurage/natural decay).
+* The default currency is _link:Thanks[]_ and is created per person as basic income, community income and environment fund. It slowly looses its value over time based on a fixed negative interest per day (demurage/natural decay).
 * Using specific transactions a link:ThankToken[] can be link:ThankMessageTokenFork[forked] (split) into or link:ThankMessageTokenMerge[merged] with other link:ThankToken[]s. This supports transferal of small amounts of value ("micro-payment") as well as reducing waste (storage, bandwidth and computing power) by renewing tokens and getting rid of old data on the long term.
 
 == Crypto-Currencies
