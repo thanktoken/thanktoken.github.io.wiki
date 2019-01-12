@@ -41,7 +41,7 @@ Each person creates new link:ThankToken[]s per day:
 
 The amount of these tokens is defined by the following table for an adult (person of the age of 18 years):
 
-[cols=">", options="header"]
+[cols=">,>,>,>", options="header"]
 |===
 |*Target*|*Amount/day* |*Amount/30 days*|*Amount/365 days*
 |P3      |`33.33333333`|  `999.99999999`|`12166,66666545`
