@@ -11,8 +11,8 @@ Thanks is the default currency of link:ThankToken[]. It has the following aspect
 * Each person can continuously xref:creation[create] tokens according to strict rules.
 
 == Value
-The actual value of a link:ThankToken[] in Thanks is not fixed but instead calculated by a fixed formula. 
-That formula is influenced by the time elapsed since the link:ThankToken[] was created and the number of transactions that have been performed. For `Thanks` the formula looks as following:
+The actual value of a link:ThankToken[] in Thanks is not fixed but decreases over time (natural decay).
+The current value is calculated by a fixed formula influenced by the time elapsed since the link:ThankToken[] was created and the number of transactions that have been performed. For `Thanks` the formula looks as following:
 
 ```
 value(token) = token.header.amount*(retain^age(token.header.timestamp))-(txfee*token.transactions.size)
@@ -61,3 +61,21 @@ So roughly every adult can generate an amount of ~1000 `Thanks` per month. Also 
 With this approach every person is valuable and generates value. Because of link:PersonIncome[person income] there is no more need for things such as `unemployment benefit` with all its complex regulations. As also other value is generated, this forms a potential earning for everyone what will result in jobs and additional earnings for everybody willing and able to work for it. The link:ComunityIncome[] can be used for all kind of infrastructure and governmental projects. It is value from the community for the community. There is no need for VAT or income tax.
 As the same huge value is also generated for link:SustainabilityFund[] there is no excuse anymore not to save our planet and rescue nature and species.
 As the value of Thanks slowly decreases over time (see xref:value[value]) there is no need for wealth tax or estate duties. While everyone can still put effot to maximize his amount of Thanks and be potentially the one with the highes balance over time Thanks will slowly level out such inequality. However, unlike in communism, you will still directly benefit from earning and having more value. There will still be free markets and prices according to supply and demand.
+
+=== Creation for children
+
+Also every child (person under 18 years) can generate link:ThankToken[]s per day just like an adult. Unless the child is old enough it can be represented by their parents (that can generate and manage the income). This also replaces things like child benefit and honors one of the most important jobs of our society: _upbringing of children_. However, we do have a problem of overpopulation and in a system with natural decay one of the best ways to get more income is getting children. This is only good to a certain degree. If children would immediately get the same income as adults this would create too much incentive to get many children. Therefore children can only generate less value as defined by the following table:
+
+.Income for children
+[cols=">,>,>,>", options="header"]
+|===
+|*Target*|*Amount/day* |*Amount/30 days*|*Amount/365 days*
+|P3      |`16.66666666`|  `499,99999980`| `6083,33333090`
+|C0      | `5.55555555`|  `166,66666650`| `2027,77777575`
+|C1      | `5.55555555`|  `166,66666650`| `2027,77777575`
+|C2      | `5.55555555`|  `166,66666650`| `2027,77777575`
+|S0      | `5.55555555`|  `166,66666650`| `2027,77777575`
+|S1      | `5.55555555`|  `166,66666650`| `2027,77777575`
+|S2      | `5.55555555`|  `166,66666650`| `2027,77777575`
+|*total* |`49,99999996`| `1499,99999880`|`18249,99998540`
+|===
