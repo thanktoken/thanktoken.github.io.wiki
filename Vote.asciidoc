@@ -5,7 +5,7 @@ toc::[]
 
 = Vote
 
-A vote is a build in currency of link:ThankToken[]. It supports democratic decisions based on the same infrastructure.
+A vote is a build-in currency of link:ThankToken[]. It supports democratic decisions based on the same infrastructure.
 A particular vote is publically announced and each voting option (e.g. a party or a candidate) is represented by a public key. A person votes by link:ThankTransaction[transfering] his vote token to one of these public keys before the initially announced voting deadline. 
 
 == Value
