@@ -53,3 +53,8 @@ The amount of these tokens is defined by the following table for an adult (perso
 |S2      |`11.11111111`|  `333.33333333`| `4055,55555515`
 |*total* |`99.99999999`| `2999,99999997`|`36499,99999635`
 |===
+
+So roughly every adult can generate an amount of ~1000 `Thanks` per month. Also he generates an amount of ~1000 `Thanks` per month as community income for his region. He generates another ~1000 `Thanks` for the sustainability funds of his region.
+
+With this approach every person is valuable and generates value. Because of link:PersonIncome[person income] there is no more need for things such as `unemployment benefit` with all its complex regulations. As also other value is generated, this forms a potential earning for everyone what will result in jobs and additional earnings for everybody willing and able to work for it. The link:ComunityIncome[] can be used for all kind of infrastructure and governmental projects. It is value from the community for the community. There is no need for VAT or income tax.
+As the same huge value is also generated for link:SustainabilityFund[] there is no excuse anymore not to save our planet and rescue nature and species.
