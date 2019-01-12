@@ -11,21 +11,23 @@ Thanks is the default currency of link:ThankToken[]. It has the following aspect
 * Each person can continuously xref:creation[create] tokens according to strict rules.
 
 == Value
-The actual value of a ThankToken is calculated by its currency using a fixed formula of the currency that everybody accepts and trusts. Therefore the value itself is typically not fixed.
+The actual value of a link:ThankToken[] in Thanks is not fixed but instead calculated by a fixed formula. 
 That formula is influenced by the time elapsed since the link:ThankToken[] was created and the number of transactions that have been performed. For `Thanks` the formula looks as following:
 
-[source]
+```
 value(token) = token.header.amount*(retain^age(token.header.timestamp))-(txfee*token.transactions.size)
+```
 
 With the following parameters:
 
 * `token.header.amount` is the initial amount of the link:ThankToken[].
+* `retain` is the daily retain factor (1-"demurrage per day") such as `0,9995`.
 * `token.header.timestamp` is the creation timestamp of the link:ThankToken[].
 * `age(token.header.timestamp)` is a function that determines the age of the token in days from its timestamp and the current date in UTC (stripping the date by truncating the time).
-* `retain` is the daily retain factor (1-"demurrage per day") such as `0,9995`.
 * `txfee` is `0.00000001` (the minimum value that can be represented)
+* `token.transactions.size` is the number of transactions that has been performed on the token.
 
-If you want a metaphor for this you can think of a link:ThankToken[] as a coin that erodes so its value decreases over time. So after one year (365 days) +1+ Thanks is worth +0.83314661+.
+If you want a metaphor for this you can think of a link:ThankToken[] as a coin that erodes so its value decreases over time. So after one year (365 days) a link:ThankToken[] with the initial amount of `1` Thanks is worth `0.83314661` Thanks.
 
 == Creation
 
