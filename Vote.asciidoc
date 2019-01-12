@@ -1,0 +1,16 @@
+:toc: macro
+toc::[]
+:idprefix:
+:idseparator: -
+
+= Vote
+
+A vote is a build in currency of link:ThankToken[]. It supports democratic decisions based on the same infrastructure.
+
+== Value
+
+The amount of a vote token is always `1` as we believe in the democratic vote pricipal of _equality_. The value is therefore also fixed to `1` and never changes.
+
+== Creation
+
+TODO to adress the democratic vote pricipal of _anonymity_, TODO
