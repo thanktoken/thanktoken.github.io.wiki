@@ -53,7 +53,7 @@ For additional transparency there is a service offered to everybody that allows 
 === Paper money as payment between individuals
 In order to pay between individual humans without an official shop involved there are the following options:
 
-1. Verification of the current paper money's value using the without paying the _natural decay_ (see above). In this case you need to find a combination of paper money notes that fit for an agreement on the deal. Apps can help you to simplify this. This way of trading is prohibited for official transactions like in shops.
+1. Verification of the current paper money's value using without paying the _natural decay_ (see above). In this case you need to find a combination of paper money notes that fit for an agreement on the deal. Apps can help you to simplify this. This way of trading is prohibited for official transactions like in shops.
 2. One person acts like a shop. He has all the required infrastructure and software (smartphone) to do the transaction officially. He will not be entirely anonymous in this case.
 3. Trust. The people are best friends. They do not care about the _natural decay_ and an absolute exact value of the payment.
 
