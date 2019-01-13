@@ -21,9 +21,9 @@ This makes the paper money a twin of a digital representation that is somehow co
 Full transparency seems not easy to align with a _natural decay_. 
 
 To reach a reasonable high transparency the idea is to connect the UUID of the paper money not directly with a link:ThankToken[] but instead with a digital account. The natural decay will be connected with the _holding period_ of the owner of the piece of paper money. The longer you own the piece of paper money without using it, the less value it will have. On the other hand: 
-----
+____
 If you spend your paper money fast, its printed value is extremely close to its actual value and it is transparent.
-----
+____
 When ever a transaction is made, you will pay the _natural decay_ caused for the holding period. This requires some interaction with the crypto-currency and the digital world. Therefore, the idea is that this is all done by the shops that accept the paper money. Let's make a simple example:
 
 You go to a shop an want to buy a nice organic bread for `1.95 Thanks`. You have a paper money note of `2 Thanks`. Now there are three different situations:
@@ -43,9 +43,9 @@ You go to a shop an want to buy a nice organic bread for `1.95 Thanks`. You have
 In any case you get your nice organic bread and go home happily.
 
 As you can guess there is some complexity in the clearing. However, as this is all handled by the shop and its infrastructure this is all hidden for the customer. 
-----
+____
 But what if the customer does not trust the shop (e.g. in case of situation 3.)?
-----
+____
 
 === Verification
 For additional transparency there is a service offered to everybody that allows to scan the QR code of a paper money note and then shows the current _holding period_ and _value_. You can use your smart-phone but there will also be anonymous devices like an ATM that can offer this service and also verify the authenticity features of the paper money. You may also use that to verify the change you get back from the shop. Paranoid users may additionally have an app or device to scan every incoming paper money that will manage the holding period and value offline without internet communication.
