@@ -17,7 +17,7 @@ The header has the following properties:
 * *`loc` (location)*: the link:ThankLocation[] where the token was created (e.g. `9F2C4M`).
 * *`tgt` (target)*: the link:ThankTarget[] this token was created for.
 * *`rcp` (recipient)*: the public key of the creator and inital recipient
-* *`sig` (signature)*: the signature of this token. Build by hashing all other values in the given order and encrypting this hash with the private key of the creator (corresponding to the public key from the `creator` field).
+* *`sig` (signature)*: the signature of this token. Build by hashing all other values in the given order and encrypting this hash with the private key of the creator (corresponding to the public key from the `rcp` field of the previous transaction).
 
 For each ThankToken a list of link:ThankTransaction[]s is stored. Whenever the ThankToken is transferred from one owner to the next a valid link:ThankTransaction[] is appended to the list. The current owner is defined by the last link:ThankTransaction[] in the list.
 
