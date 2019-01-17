@@ -21,7 +21,7 @@ value(token) = token.header.amount*(retain^age(token.header.timestamp))-(txfee*t
 With the following parameters:
 
 * `token.header.amount` is the initial amount of the link:ThankToken[].
-* `retain` is the daily retain factor (1-"demurrage per day") such as `0,9995`.
+* `retain` is the daily retain factor (1-"demurrage per day") what is `0,9995` (see e.g. https://github.com/thanktoken/thanks4java/blob/master/core/api/src/main/java/io/github/thanktoken/core/api/currency/Thanks.java#L24[here]).
 * `token.header.timestamp` is the creation timestamp of the link:ThankToken[].
 * `age(token.header.timestamp)` is a function that determines the age of the token in days from its timestamp and the current date in UTC (stripping the date by truncating the time).
 * `txfee` is `0.00000001` (the minimum value that can be represented)
