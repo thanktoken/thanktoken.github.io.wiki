@@ -8,7 +8,7 @@ toc::[]
 A ThankToken is used to represent an atomic initial amount of a specific currenry. It consists of a header and a list of link:ThankTransaction[transactions].
 
 == Header
-The header has the following format:
+The header has the following properties:
 
 * *`v` (version)*: the version of the token. Sequentially increased when new algorithms or formats come out.
 * *`a` (amount)*: the initial and atomic amount for the value of the token (e.g. 0.01 or 1000).
