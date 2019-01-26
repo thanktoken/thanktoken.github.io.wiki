@@ -5,7 +5,7 @@ toc::[]
 
 = Person Income
 
-With link:ThankToken[] currenties like link:Thanks[] or link:Gradido[] support a _person income_. In other contexts this may also be called _basic income_. To put it short: every person is valuable and therefore is allowed to generate _person income_.
+With link:ThankToken[] currenties like link:Thanks[] or link:Gradido[] support a _person income_. In other contexts this may also be called _basic income_. To put it short: every person is valuable and allowed to generate _person income_.
 
 This way people are allowed to just be. They are not forced to take horrible jobs because otherwise they have nothing to survive. Still people will work and do things that bring value to society. They can even better do the work they love to do.
 
