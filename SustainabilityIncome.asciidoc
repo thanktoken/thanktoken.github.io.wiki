@@ -3,8 +3,10 @@ toc::[]
 :idprefix:
 :idseparator: -
 
-= Sustainability Fund
+= Sustainability Income
 
-We are on our way to ruin our planet and thereby also ourselves with our current monetary system. With link:Thanks[] there will be lots of value or income generated for sustainability as fund. This means for each person there are continuously link:Thanks[] created that can only be used for sustainable projects (to plant trees, to take plastic out of the oceans, etc.). It is actually the same amount as the income of the entire government of the world by design. This simply means one thing: There is no more excuse not to save our planet!
-
+With our current monetary system we are on our way to ruin our planet and thereby also ourselves. With currencies like link:Thanks[] or link:Gradido[] there will be lots of value link:UniversalIncome[generated per person] as _sustainability income_. This value builds a fund, that can only be used for sustainable projects (to plant trees, to take plastic out of the oceans, etc.). It is the same amount as the entire link:CommunityIncome[community income] of the world by design. This simply means one thing: 
+____
+There is no more excuse not to save our planet!
+____
 All link:ThankTransaction[transactions] transfering link:ThankToken[]s from the sustainability fund to someone else are transparent on the public ledger. There is a law forcing that only certified companies can receive it and they make their public key visible and can not stay anonymous. Everybody can see which company received what amount of money. Everybody can control that the money is actually used for what it is designated for: sustainability. The government has to operate and pay companies that control this and do the certification of sustainable companies according to strict and transparent rules.
