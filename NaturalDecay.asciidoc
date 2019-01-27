@@ -1,0 +1,13 @@
+:toc:
+toc::[]
+= Natural Decay
+
+Most of the greatest innovations of human mankind have been inspired by nature. Our current monetary system is designed such that value can be stored forever and can even grow exponentially via interest. We might be used to this but it is entirely against principles of our nature. The reason why we exploit and ruin our plant is because our current money is setting the wrong incentives. So what can we learn from nature about values? Nature showers us with food and all we need for our daily live for free. While in nature also young life grows exponentially there is a force working against it that is stronger. The natural decay ensures that nothing stays forever.
+
+image:https://thanktoken.github.io/img/NaturalDecay.jpg["Rotting strawberry"]
+
+So as an example nature gives us a strawberry for free. If we found and picked it, we own it. It has some value for us and can feed our hunger. However, if we just keep the strawberry without using it, decay will let it rot slowly. Other goods of nature like wood will rot slower but nothing lasts forever.
+
+== Applying natural decay to money?
+
+It may sound odd in the very first place to apply this principle to money. We are used to the fact that money is not rotting. This is especially true for digital money.
