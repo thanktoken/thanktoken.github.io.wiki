@@ -2,7 +2,7 @@
 
 This project is founded on the work of many other people. With this page we want to say link:Thanks[] and give credit to them.
 
-== Innovators and protagonists of a fair economy
+== Innovators and protagonists of a fair and social economy
 
 * https://en.wikipedia.org/wiki/Silvio_Gesell[Silvio Gesell] - see link:NaturalDecay[]
 * https://en.wikipedia.org/wiki/Adolf_Damaschke[Adolf Damaschke] - see see link:NaturalDecay[]
