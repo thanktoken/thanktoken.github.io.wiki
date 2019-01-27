@@ -19,6 +19,7 @@ This project is founded on the work of many other people. With this page we want
 * https://monneta.org/kathrin-latsch/[Kathrin Latsch] and all people behind https://monneta.org/[Monneta.org]
 * https://en.wikipedia.org/wiki/Joseph_Huber_(economist)[Joseph Huber] and all people behind https://vollgeld.de/[Vollgeld]
 * All people behind https://www.monetative.de/[Monetative.de]
+* Hajo Köhn and all people behind https://neuegeldordnung.de/[NGO]
 
 == Inventors of cryptography and -currencies
 
