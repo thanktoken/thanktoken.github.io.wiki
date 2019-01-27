@@ -1,0 +1,34 @@
+= Credits
+
+This project is founded on the work of many other people. With this page we want to say link:Thanks[] and give credit to them.
+
+== Innovators and protagonists of a fair economy
+
+* https://en.wikipedia.org/wiki/Silvio_Gesell[Silvio Gesell] - see link:NaturalDecay[]
+* https://en.wikipedia.org/wiki/Adolf_Damaschke[Adolf Damaschke] - see see link:NaturalDecay[]
+* https://de.wikipedia.org/wiki/Ulmer_Modell[Helmut Pelzer] - see link:PersonIncome[]
+* https://en.wikipedia.org/wiki/Dieter_Althaus[Dieter Althaus] - see link:PersonIncome[]
+* https://de.wikipedia.org/wiki/Thomas_Straubhaar[Thomas Straubhaar] - see link:PersonIncome[]
+* https://en.wikipedia.org/wiki/G%C3%B6tz_Werner[Götz Werner] - see link:PersonIncome[]
+* https://www.xing.com/profile/Bernd_Hueckstaedt[Bernd Hückstädt] and all people behind https://gradido.net[Gradido]
+* http://www.systemische-wirtschaftsforschung.de/dag-schulze/[Dag Schulze] - see http://www.gleichgewichtsgeld.de/[Gleichgewichtsgeld]
+* http://martinfinger.de/[Martin Finger] - see http://credere.eu/[Credere]
+* All people behind https://www.grundeinkommen.de/[Grundeinkommen.de]
+* https://en.wikipedia.org/wiki/Irving_Fisher[Irving Fisher]
+* All people behind https://www.inwo.de/[INWO.de]
+* https://monneta.org/kathrin-latsch/[Kathrin Latsch] and all people behind https://monneta.org/[Monneta.org]
+* https://en.wikipedia.org/wiki/Joseph_Huber_(economist)[Joseph Huber] and all people behind https://vollgeld.de/[Vollgeld]
+* All people behind https://www.monetative.de/[Monetative.de]
+
+== Inventors of cryptography and -currencies
+
+* https://en.wikipedia.org/wiki/Ron_Rivest[Ron Rivest], https://en.wikipedia.org/wiki/Adi_Shamir[Adi Shamir], and https://en.wikipedia.org/wiki/Leonard_Adleman[Leonard Adleman] as well as https://en.wikipedia.org/wiki/Clifford_Cocks[Clifford Cocks] - see https://en.wikipedia.org/wiki/RSA_(cryptosystem)[RSA]
+* David W. Kravitz and the https://en.wikipedia.org/wiki/National_Institute_of_Standards_and_Technology[NIST] - see https://en.wikipedia.org/wiki/Digital_Signature_Algorithm[DSA]
+* https://en.wikipedia.org/wiki/Satoshi_Nakamoto[Satoshi Nakamoto] - see http://bitcoin.org/[Bitcoin]
+* https://en.wikipedia.org/wiki/Vitalik_Buterin[Vitalik Buterin] - see https://ethereum.org/[Ethereum]
+* 
+
+== Sources of image material
+
+* http://pixabay.com/[Pixabay.com]
+* Timothy Straight - see link:NaturalDecay[] from https://vimeo.com/123752824[vimeo.com]
