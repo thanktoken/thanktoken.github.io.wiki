@@ -6,8 +6,18 @@ Most of the greatest innovations of human mankind have been inspired by nature. 
 
 image:https://thanktoken.github.io/img/NaturalDecay.jpg["Rotting strawberry"]
 
-So as an example nature gives us a strawberry for free. If we found and picked it, we own it. It has some value for us and can feed our hunger. However, if we just keep the strawberry without using it, decay will let it rot slowly. Other goods of nature like wood will rot slower but nothing lasts forever.
+So as an example nature gives us a strawberry for free. If we found and picked it, we own it. It has some value for us and can feed our hunger. However, if we just keep the strawberry without using it, decay will let it rot slowly. This applies to all goods continously created by nature. Some of them like wood will rot slower but nothing lasts forever.
 
 == Applying natural decay to money?
 
-It may sound odd in the very first place to apply this principle to money. We are used to the fact that money is not rotting. This is especially true for digital money.
+It may sound odd in the very first place to apply this principle to money. We are used to the fact that money is not rotting. This is especially true for digital money. However, it is a very smart idea to apply natural deay to a digital crypto-currency. Of course its value should not rot as fast as fruits, but it should slowly loose value over time. This has the following benefits:
+
+* *Increased circulation speed*
++ 
+Natural decay increases flow as the value can not be stored forever. The big problem of all our financial crisis has been hoarding of money.
+* *More justice*
++
+Currently it is possible to inherit enourmous ammounts of money. Families can live from the interest and dividend created from it. On the other hand other people grow up poor and have almost nothing to live. https://www.oxfam.org/[Oxfam] is showing the massive inequality caused by our monetary system. With a natural decay it will not make sense to hoard millions or billions of money anymore. It can still make sense to gather value to be prepared for hard times and the unexpected.
+* *Positive creation* 
++
+Natural decay allows to continuosly generate new value via link:UniversalIncome[] without causing inflation. We can change from a negative system where you are nothing by default and money is created by debt to a positive system where everybody is valueable and is honored with link:PersonIncome[]. Due to the laws of math the total amount of value will approximate a limit if a constant amount is continously created and a fixed natural decay is applied. This allows stable prices.
