@@ -11,7 +11,7 @@ It works using the following principles:
 * A link:ThankTransaction[] transfers a link:ThankToken[] from one owner to another. It therefore contains the public key of the new owner and is signed with the private key of the previous owner.
 * For each link:ThankToken[] the correpsonding link:ThankTransaction[]s build a crypto-chain and audit-trail of the token. The current owner is the recipient from the last link:ThankTransaction[] in the chain.
 * A link:ThankToken[] has a currency. According to the currency the creation and value calculation can differ. This allows to reuse the same technological core for different currencies. 
-** The default currency is _link:Thanks[]_ and is created per person as basic income, community income and environment fund. It slowly looses its value over time based on a fixed negative interest per day (demurage/natural decay).
+** The default currency is _link:Thanks[]_ and is created per person as link:UniversalIncome[universal income] (income for link:PersonIncome[person], link:CommunityIncome[community] and link:Sustainability[sustainability]). It slowly looses its value over time based on a fixed negative interest per day (demurage/natural decay).
 ** Also _link:Vote[]_ is a currency that supports direct democratic decisions on the same protocol and technology.
 * Using specific transactions a link:ThankToken[] can be link:ThankMessageTokenFork[forked] (split) into or link:ThankMessageTokenMerge[merged] with other link:ThankToken[]s. This supports transferal of small amounts of value ("micro-payment") as well as reducing waste (storage, bandwidth and computing power) by renewing tokens and getting rid of old data on the long term.
 
