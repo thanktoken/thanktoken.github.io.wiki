@@ -10,15 +10,15 @@ Each link:ThankToken[] carries the `ThankLocation` where it was created. This is
 == OLC
 The default location is determined and encoded as an https://en.wikipedia.org/wiki/Open_Location_Code[Open Location Code] (OLC). See also https://plus.codes/[plus.codes] for further details. 
 
-=== Sectors
+=== Sector
 To build this code the world is divided into 9x18 `sectors` as squares of the https://en.wikipedia.org/wiki/World_Geodetic_System[WGS84-Ellipsoid] with 20˚ each. This is illustrated by the following figure:
 image:https://thanktoken.github.io/img/OLC/Sectors.png["Sectors of the World", width="450", link="https://thanktoken.github.io/img/OLC/Sectors.png"]
 
-=== Areas
+=== Area
 Each of this sectors is again divided into 20x20 `areas` as squares with 1˚ each. This is illustrated for the sector `9F` by the following figure:
 image:https://thanktoken.github.io/img/OLC/Areas-Sector9F.png["Areas in sector 9F", width="450", link="https://thanktoken.github.io/img/OLC/Areas-Sector9F.png"]
 
-=== Regions
+=== Region
 Each of this areas is again divided into 20x20 `regions` as squares with 0.05˚ each. This is illustrated for the area `9F2C` by the following figure:
 image:https://thanktoken.github.io/img/OLC/Regions-Area9F2C.png["Regions in area 9F2C (northern Germany)", width="450", link="https://thanktoken.github.io/img/OLC/Regions-Area9F2C.png"]
 
