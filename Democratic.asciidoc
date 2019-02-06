@@ -1,0 +1,19 @@
+:toc: macro
+toc::[]
+:idprefix:
+:idseparator: -
+
+= ThankToken is democratic
+
+[quote, Abraham Lincoln (1809 – 1865), https://www.washjeff.edu/quotes-on-democracy]
+____
+The ballot is stronger than the bullet.
+____
+
+image:https://thanktoken.github.io/img/democratic.jpg["democratic"]
+
+Every link:ThankToken[] is created by the participating people as link:UniversalIcome[universal income]. This ensures that the power over value lies in the hand of the entire people rather than only few mighty ones such as banks or governments that are easy to corrupt.
+
+As we all know humans have a tendency for egoism, the link:UniversalIcome[universal income] does not only include link:PersonIcome[person income], but also link:CommunityIncome[community income] and link:SustainabilityIncome[sustainability income]. People can not only transfer their generated community and sustainability income directly to the link:Vote[voted] governments. Everybody is also allowed to transfer value from these sources directly to certified projects. This way you can decide to give your community income to the new school, the library, the village square, the road construction, or what ever project is available that suits you best. So everyone can be a little politician and take influence. If you do not want to take your time for such choices you can of course directly transfer the value to the government and let them decide what is best. The higher the trust in the government the more value and decision power will be given to them.
+
+We belive this will lead to a real democracy leading to better and more representive decisions.
