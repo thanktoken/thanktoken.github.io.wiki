@@ -1,0 +1,14 @@
+:toc: macro
+toc::[]
+:idprefix:
+:idseparator: -
+
+= ThankToken is natural
+
+[quote, https://quoteinvestigator.com/2011/10/20/last-tree-cut/]
+____
+When the last tree has been cut down, the last fish caught, the last river poisoned, only then will we realize that one cannot eat money.
+____
+
+image:https://thanktoken.github.io/img/natural.jpg["natural"]
+
