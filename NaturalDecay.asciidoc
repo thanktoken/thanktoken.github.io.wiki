@@ -23,7 +23,7 @@ Currently it is possible to inherit enourmous ammounts of money. Families can li
 Natural decay allows to continuosly generate new value via link:UniversalIncome[universal income] without causing inflation. We can change from a negative system where you are nothing by default and money is created by debt to a positive system where everybody is valueable and is honored with link:PersonIncome[person income]. Due to the laws of math the total amount of value will approximate a limit if a constant amount is continously created and a fixed natural decay is applied. This allows stable prices.
 
 == Natural Economic Order
-image:https://thanktoken.github.io/img/people/Silvio_Gesell.jpg["Portrait of Silvio Gesell",float=left]
+image:https://thanktoken.github.io/img/people/Silvio_Gesell.jpg["Portrait of Silvio Gesell",role=left]
 In 1949 the smart economist https://en.wikipedia.org/wiki/Silvio_Gesell[Silvio Gesell] published his major work https://userpage.fu-berlin.de/~roehrigw/gesell/nwo/nwo.pdf[Die natürliche Wirtschaftsordnung] (in English https://www.community-exchange.org/docs/Gesell/en/neo/[The Natural Economic Order]).
 
 He proposed to apply natural decay to our money (including paper money). Also he suggested to make our land public good (again), so people will not escape the natural decay by shifting their value from money to land. The middle ages have already shown us what happens if a few rich people own the land and the poor farmers have to borrow it from them.
