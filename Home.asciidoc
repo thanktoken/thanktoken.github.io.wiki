@@ -8,11 +8,12 @@ This project aims to define a new bonus and trade system that brings freedom and
 == Benefits
 link:ThankToken[] and link:Thanks[] have the following benefits:
 
-* link:Inclusive[]: Every person is valuable and included.
-* link:Fair[]: Designed for social justice and fairness. 
-* link:Democratic[]: Everybody can vote and take influence. 
-* link:Sustainable[]: Live in balance with our planet.
-* link:Secure[]: Based on established cryptograpy with design for upgrading.
+* link:Inclusive[inclusive]: every person is valuable and included.
+* link:Fair[fair]: designed for social justice and fairness.
+* link:Democratic[democratic]: everybody can vote and take influence.
+* link:Community[community-driven]: a bottom-up approach that is as strong as its community.
+* link:Sustainable[sustainable]: live in balance with our planet.
+* link:Secure[secure]: based on established cryptograpy with design for upgrading.
 
 == How it works
 It works using the following principles:
