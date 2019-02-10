@@ -28,7 +28,7 @@ This project is founded on the work of many other people. With this page we want
 * https://en.wikipedia.org/wiki/Satoshi_Nakamoto[Satoshi Nakamoto] - see http://bitcoin.org/[Bitcoin]
 * https://en.wikipedia.org/wiki/Vitalik_Buterin[Vitalik Buterin] - see https://ethereum.org/[Ethereum]
 
-== Sources of image material
+== Image material and other resources
 
 * http://pixabay.com/[Pixabay.com]
 * Timothy Straight - see link:NaturalDecay[] from https://vimeo.com/123752824[vimeo.com]
