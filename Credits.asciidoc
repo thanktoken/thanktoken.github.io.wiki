@@ -27,9 +27,9 @@ This project is founded on the work of many other people. With this page we want
 * David W. Kravitz and the https://en.wikipedia.org/wiki/National_Institute_of_Standards_and_Technology[NIST] - see https://en.wikipedia.org/wiki/Digital_Signature_Algorithm[DSA]
 * https://en.wikipedia.org/wiki/Satoshi_Nakamoto[Satoshi Nakamoto] - see http://bitcoin.org/[Bitcoin]
 * https://en.wikipedia.org/wiki/Vitalik_Buterin[Vitalik Buterin] - see https://ethereum.org/[Ethereum]
-* 
 
 == Sources of image material
 
 * http://pixabay.com/[Pixabay.com]
 * Timothy Straight - see link:NaturalDecay[] from https://vimeo.com/123752824[vimeo.com]
+* https://github.com[Github.com] for giving free infrastructure to open-source projects like this
