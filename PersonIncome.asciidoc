@@ -5,6 +5,11 @@ toc::[]
 
 = Person Income
 
+[quote, Declaration of Independence by Thomas Jefferson (1743-1826), https://www.archives.gov/founding-docs/declaration-transcript]
+____
+all men are created equal
+____
+
 With link:ThankToken[] currencies like link:Thanks[] or link:Gradido[] support a _person income_. In other contexts this may also be called _basic income_. To put it short: every person is valuable and allowed to generate _person income_.
 
 image:https://thanktoken.github.io/img/inclusion.jpg["Inclusion"]
