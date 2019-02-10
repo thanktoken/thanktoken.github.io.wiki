@@ -1,0 +1,23 @@
+:toc: macro
+toc::[]
+:idprefix:
+:idseparator: -
+
+= Identification
+
+Crypto-currencies like https://bitcoin.org/[bitcoin] are fully pseudonymous, some others like https://z.cash/[Zcash] are even anonymous. Also with link:ThankToken[] you can do pseudonymous payments. 
+
+== The problem
+However, as we support link:UniversalIncome[universal income] there is a new challenge: How can we ensure that each natural person only has one single digital identity permitted to link:UniversalIncome[create value].
+
+This problem requires some balance between data privacy and strong authentication. 
+
+If we did not care about authentication we could let every virtual identity create link:UniversalIncome[universal income]. However, then the same natural person could create as many virtual identities to gain as much link:PersonIncome[person income] as desired. This will immediatly lead to fraud and there will be no trust in the value created.
+
+On the other hand, if we did not care about data privacy we could let everyone publish a signed high-quality scan of his passport in order to be allowed to create link:UniversalIncome[universal income]. Exposing such senitive data publically is absoutely insane, would be illegal and also open the door for criminals to missuse the collected data.
+
+== The solution
+We solve this problem with the following aspects:
+
+* You need to register your public key for link:UniversalIncome[universal income] in the link:IdentityServiceOffice[identity service office] of your link:ThankLocation#Region[region].
+* TODO link:IdentityService[]
