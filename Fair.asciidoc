@@ -1,0 +1,17 @@
+:toc: macro
+toc::[]
+:idprefix:
+:idseparator: -
+
+= ThankToken is fair
+[quote, Bryan Stevenson (*1959), https://www.goodreads.com/quotes/844823-the-opposite-of-poverty-is-not-wealth-in-too-many]
+____
+The opposite of poverty is not wealth. In too many places, the opposite of poverty is justice.
+____
+
+image:https://thanktoken.github.io/img/fair.jpg["fair"]
+
+TODO: Designed for social justice and fairness.
+
+Everybody will be born with equal chances, options, access
+
