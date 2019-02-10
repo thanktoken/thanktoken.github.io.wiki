@@ -9,8 +9,7 @@ toc::[]
 ____
 all men are created equal
 ____
-
-
+{empty} +
 With link:ThankToken[] currencies like link:Thanks[] or link:Gradido[] support a _person income_. In other contexts this may also be called _basic income_. To put it short: every person is valuable and allowed to generate _person income_.
 
 image:https://thanktoken.github.io/img/inclusion.jpg["Inclusion"]
