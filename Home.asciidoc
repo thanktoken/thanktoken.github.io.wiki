@@ -1,9 +1,20 @@
 :toc:
 toc::[]
+
 = Thanks - a sustainable crypto-currency
 
-This project aims to define a new bonus and trade system that brings freedom and peace to the world. It was heavily inspired by http://gradido.net/[gradido] and http://www.gleichgewichtsgeld.de/[Gleichgewichtsgeld]. It is designed to scale for a massive global usage and to be de-centralized combining existing and new concepts of crypto-currencies.
+This project aims to define a new bonus and trade system that brings freedom and peace to the world. It was heavily inspired by http://gradido.net/[gradido] and http://www.gleichgewichtsgeld.de/[Gleichgewichtsgeld]. It is designed to scale for a massive global usage based on a distributed ledger combining existing and new concepts of crypto-currencies.
 
+== Benefits
+link:ThankToken[] and link:Thanks[] have the following benefits:
+
+* link:Inclusive[]: Every person is valuable and included.
+* link:Fair[]: Designed for social justice and fairness. 
+* link:Democratic[]: Everybody can vote and take influence. 
+* link:Sustainable[]: Live in balance with our planet.
+* link:Secure[]: Based on established cryptograpy with design for upgrading.
+
+== How it works
 It works using the following principles:
 
 * Atomic link:ThankToken[]s representing arbitrary value (as analogy to a coin) are stored in a public distributed and redundant ledger using cryptographic algorithms.
