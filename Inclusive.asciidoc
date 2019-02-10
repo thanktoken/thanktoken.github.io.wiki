@@ -11,7 +11,7 @@ ____
 
 image:https://thanktoken.github.io/img/inclusion.jpg["Inclusion"]
 
-With link:ThankToken[] every participating person is allowed to generate link:UniversalIncome[]. This way people can no more be considered as cost factor but become a value factor. We believe that this approach will change the human mankind for the better. No more burdens for people currently seen as "unproductive" and "costly" such as babies, eldery, or disabled.
+With link:ThankToken[] every participating person is allowed to generate link:UniversalIncome[universal income]. This way people can no more be considered as cost factor but become a value factor. We believe that this approach will change the human mankind for the better. No more burdens for people currently seen as "unproductive" and "costly" such as babies, eldery, or disabled.
 
 ____
 We stand together as a big community where everybody is included!
