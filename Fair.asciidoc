@@ -8,9 +8,36 @@ toc::[]
 ____
 The opposite of poverty is not wealth. In too many places, the opposite of poverty is justice.
 ____
+[quote, Declaration of Independence by Thomas Jefferson (1743-1826), https://www.archives.gov/founding-docs/declaration-transcript]
+____
+all men are created equal
+____
 
 image:https://thanktoken.github.io/img/fair.jpg["fair"]
 
+https://www.oxfam.org/[Oxfam] is showing the massive inequality caused by our monetary system:
+[quote, Oxfam.org, https://www.oxfam.org/en/research/economy-1]
+____
+The richest 1% have more wealth than the rest of the world combined. 
+____
+
+Our current monetary system has caused enormous progress in technology during the last century. We have increased our efficiency of producing goods including food by a magnitude in the last decades. 
+
+[quote, United Nations, https://news.un.org/en/story/2018/09/1019602
+____
+Somewhere, every five seconds, a child under 15 dies
+____
+
+* in western countries a huge overproduction of food is distroyed to keep up prices
+* millions of people are starving to death
+* millions of people are dying of deaseses easy to cure
+* millions of people have nothing to live from
+* millions of people are treated like treated like dirt
+
+Don't you agree that we have a severe problem of sharing the values we have on our planet?
+
+== How to change
+link:ThankToken[] is creating value by link:UniversalIncome[universal income]. 
 TODO: Designed for social justice and fairness.
 
 Everybody will be born with equal chances, options, access
