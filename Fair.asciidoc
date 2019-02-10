@@ -4,7 +4,7 @@ toc::[]
 :idseparator: -
 
 = ThankToken is fair
-https://www.oxfam.org/[Oxfam] is showing the massive inequality caused by our monetary system:
+https://www.oxfam.org/[Oxfam] is showing the massive inequality caused by our current monetary system with Euro, Dollar, etc.:
 [quote, Oxfam.org, https://www.oxfam.org/en/research/economy-1]
 ____
 The richest 1% have more wealth than the rest of the world combined. 
