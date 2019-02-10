@@ -3,7 +3,7 @@ toc::[]
 :idprefix:
 :idseparator: -
 
-= ThankToken is natural
+= ThankToken is natural and sustainable
 
 [quote, https://quoteinvestigator.com/2011/10/20/last-tree-cut/]
 ____
