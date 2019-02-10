@@ -20,4 +20,4 @@ On the other hand, if we did not care about data privacy we could let everyone p
 We solve this problem with the following aspects:
 
 * You need to register your public key for link:UniversalIncome[universal income] in the link:IdentityServiceOffice[identity service office] of your link:ThankLocation#Region[region].
-* TODO link:IdentityService[]
+* TODO link:GlobalIdentityService[global identity service]
