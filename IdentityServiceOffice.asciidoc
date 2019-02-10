@@ -22,7 +22,7 @@ The identity service officers will do the following:
 ** Unique identifier of the identity card
 * This hash combined with the current timestamp and the link:ThankLocation#Region[region code]
 * This combination is signed with the private key of the identity service officer dedicated for the identification
-* The signed result is sent as request to the link:IdentificationService[identification service]
+* The signed result is sent as request to the link:GlobalIdentityService[global identity service]
 * That service will respond with a signed message
 * The message is verified and checked if the newcomer is not already registered for a different link:ThankLocation#Region[region]. Otherwise the entire application is rejected and the process terminates here.
 * If all is valid the unique identity is associated with the public key of the newcomer. This information is written on the participation contract and kept secure.
@@ -35,7 +35,7 @@ The identity service officers will do the following:
 * The participation contract is field in the archive of the identity service office.
 
 == Data privacy
-Please note that the public key of the newcomer is not written on the participation contract. Also the contract only contains the year and not the exact date. Matching a natural person with a public key would still not be possible even if all participation contracts as well as all data from the link:IdentificationService[identification service] would be stolen and combined.
+Please note that the public key of the newcomer is not written on the participation contract. Also the contract only contains the year and not the exact date. Matching a natural person with a public key would still not be possible even if all participation contracts as well as all data from the link:GlobalIdentityService[globlal identity service] would be stolen and combined.
 
 Further, you should also note that the only real information that can be revealed from the public key registered for link:UniversalIncome[universal income] is when value was generated and where it has been spent. As the amount of the link:UniversalIncome[universal income] is fixed and given there is no sensitive information in it. As it is generated per day the only additional information is the exact time when this happend. If you care extremly about data privacy you can
 
@@ -47,4 +47,4 @@ Further, you should also note that the only real information that can be reveale
 If you already have an identity for link:UniversalIncome[universal income] you can prolong it without another xref:identification-grant[identification grant]. Therefore you send a prolonging request containing a new public key to the identity service office that you sign with your current private key before it is expired as well as with your new private key. The new public key will then be signed by two identity service officers without the need to show up phyiscally again.
 
 == Cancellation
-In case you move to a new link:ThankLocation#Region[region] you can request a cancellation at the identity service office. The process will be similar to the xref:identification-grant[identification grant] but the identity service officers will send the cancellation to the link:IdentificationService[identification service] for the cancellation date. This date has to be equal to or after the expiry date of your current ID for link:PersonIncome[person income]. After the cancellation date you will be able to run through the xref:identification-grant[identification grant] in the identity service office of a different link:ThankLocation#Region[region].
+In case you move to a new link:ThankLocation#Region[region] you can request a cancellation at the identity service office. The process will be similar to the xref:identification-grant[identification grant] but the identity service officers will send the cancellation to the link:GlobalIdentityService[global identity service] for the cancellation date. This date has to be equal to or after the expiry date of your current ID for link:PersonIncome[person income]. After the cancellation date you will be able to run through the xref:identification-grant[identification grant] in the identity service office of a different link:ThankLocation#Region[region].
