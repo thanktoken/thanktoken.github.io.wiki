@@ -4,20 +4,15 @@ toc::[]
 :idseparator: -
 
 = ThankToken is fair
-[quote, Bryan Stevenson (*1959), https://www.goodreads.com/quotes/844823-the-opposite-of-poverty-is-not-wealth-in-too-many]
-____
-The opposite of poverty is not wealth. In too many places, the opposite of poverty is justice.
-____
-
-image:https://thanktoken.github.io/img/fair.jpg["fair"]
-
 https://www.oxfam.org/[Oxfam] is showing the massive inequality caused by our monetary system:
 [quote, Oxfam.org, https://www.oxfam.org/en/research/economy-1]
 ____
 The richest 1% have more wealth than the rest of the world combined. 
 ____
 
-Our current monetary system has caused enormous progress in technology during the last century. We have increased our efficiency of producing goods including food by a magnitude in the last decades. 
+image:https://thanktoken.github.io/img/fair.jpg["fair"]
+
+Our current monetary system has caused enormous progress in technology during the last century. We have increased our efficiency of producing goods including food by a magnitude in the last decades. But...
 
 [quote, United Nations, https://news.un.org/en/story/2018/09/1019602]
 ____
