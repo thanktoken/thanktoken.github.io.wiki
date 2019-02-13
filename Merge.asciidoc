@@ -1,3 +1,8 @@
+:toc: macro
+toc::[]
+:idprefix:
+:idseparator: -
+
 = Merge of a ThankToken
 
 .Merge
