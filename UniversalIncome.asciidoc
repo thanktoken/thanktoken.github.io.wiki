@@ -15,8 +15,8 @@ Hence for every participating person value is created continuously in the form o
 
 The universal income is created in the following forms:
 
-* link:PersonIncome[]
-* link:CommunityIncome[]
-* link:SustainabilityIncome[]
+* link:PersonIncome[person income]
+* link:CommunityIncome[community income]
+* link:SustainabilityIncome[sustainability income]
 
  
