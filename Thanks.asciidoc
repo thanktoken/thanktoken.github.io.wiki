@@ -41,7 +41,8 @@ Each person creates new link:ThankToken[]s per day:
 * link:ThankTarget#s1[S1]: One link:ThankToken[] for link:SustainabilityFund[] of his link:ThankLocation#area[Area]
 * link:ThankTarget#s2[S2]: One link:ThankToken[] for link:SustainabilityFund[] of his link:ThankLocation#sector[Sector]
 
-The amount of these tokens is defined by the following table for an adult (person of the age of 18 years):
+=== Creation for adults
+The amount of these tokens is defined by the following table for an adult (person of the age of at least 18 years):
 
 [cols=">,>,>,>", options="header"]
 |===
