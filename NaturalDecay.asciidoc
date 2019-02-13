@@ -22,5 +22,5 @@ Natural decay increases flow as the value can not be stored forever. The big pro
 image:https://thanktoken.github.io/img/people/Silvio_Gesell.jpg["Portrait of Silvio Gesell",role=left,float=left]
 In 1949 the smart economist https://en.wikipedia.org/wiki/Silvio_Gesell[Silvio Gesell] published his major work https://userpage.fu-berlin.de/~roehrigw/gesell/nwo/nwo.pdf[Die natürliche Wirtschaftsordnung] (in English https://www.community-exchange.org/docs/Gesell/en/neo/[The Natural Economic Order]).
 
-He proposed to apply natural decay to our money (including paper money). Also he suggested to make our land public good (again), so people will not escape the natural decay by shifting their value from money to land. The middle ages have already shown us what happens if a few rich people own the land and the poor farmers have to borrow it from them.
+He proposed to apply natural decay to our money (including paper money). Also he suggested a link:LandReform[land reform] to make our land public good (again), so people will not escape the natural decay by shifting their value from money to land. The middle ages have already shown us what happens if a few rich people own the land and the poor farmers have to borrow it from them.
 
