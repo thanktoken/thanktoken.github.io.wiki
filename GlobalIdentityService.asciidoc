@@ -5,4 +5,4 @@ toc::[]
 
 = Global Identity Service
 
-A central and global service manages unique IDs for natural persons based on hashes of personal identification data assigned to a link:ThankLocation#Region[region]. This service has not a single clue which natural person belongs to which hash and which unique ID. This service is private. Its data is not published. Also the service itself is only available to authenticated _identity service offices_.
+The _global identity service_ is a central and global service managing unique IDs for natural persons based on hashes of personal identification data. This is required for the link:Identification[identification]. Further, this service assigns every unique ID to a link:ThankLocation#Region[region]. However, the service has not a single clue which natural person belongs to which hash and which unique ID. This service is private. Its data is not published. Also the service itself is only available to authenticated _identity service offices_ as they have to sign requests using their private key.
