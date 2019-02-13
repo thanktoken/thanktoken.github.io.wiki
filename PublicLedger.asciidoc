@@ -20,7 +20,7 @@ A node that only wants to participate for data from the link:ThankLocation#Regio
 ```
 {
   "location":{"val":"9F2C4M"},
-  "version":{"min":"v002"},
+  "version":{"min":"v2"},
   "algorithm":{"list":["c25519","s256k1"]}
   "timestamp":{"min":"20200131"}
 }
@@ -31,7 +31,7 @@ A node that only wants to participate for data from the link:ThankLocation#Regio
 The API of the link:ThankToken[] nodes has the following scheme:
 
 ```
-https://«hostname»/«http-verb»/«version»/«location»/«entity»/«details»
+https://«hostname»/«http-verb»/«version»/«algorithm»/«location»/«entity»/«details»
 ```
 
 .Segments of REST API
@@ -40,7 +40,8 @@ https://«hostname»/«http-verb»/«version»/«location»/«entity»/«details
 |*Segment*|*Description*|*Example*
 |«hostname»|DNS name or IP of the server|`thanks.net`
 |«http-verb»|`GET` for "static" reading, `POST` for dynamic requests|`GET`
-|«version»|The link:ThankVersion[]|`v002`
+|«version»|The link:ThankVersion[]|`v2`
+|«algorithm»|The link:ThankAlgorithm[]|`s256k1`
 |«location»|The path of the link:ThankLocation[], typically `«sector»/«area»/«region»`|`87/G7/MX`
 |«entity»|The requested object type.|`token`
 |«detail»|The further API path|`Thanks/2020/01/31/`
@@ -49,7 +50,7 @@ https://«hostname»/«http-verb»/«version»/«location»/«entity»/«details
 === Get Token
 
 ```
-https://«hostname»/GET/«version»/«location»/token/«currency»/«timestamp»/«object»
+https://«hostname»/GET/«version»/«algorithm»/«location»/token/«currency»/«timestamp»/«object»
 ```
 
 .Specific segments of GET token
