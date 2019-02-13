@@ -8,9 +8,9 @@ toc::[]
 Gradido (see https://gradido.net[gradido.net]) describes itself as a _Natural Economy of Life
 for Worldwide Prosperity and Peace in Harmony with Nature_. It is a platform as well as a community to transform our monetary system to the better. GraDiDo stands for:
 
-* *Gra*titude
-* *Di*gnity
-* *Do*nation
+* *Gra*-titude
+* *Di*-gnity
+* *Do*-nation
 
 The link:ThankToken[] project is heavily inspired by Gradido. However, it is slightly different in some aspects. Therefore it has a different name, is driven by its own community (with overlaps and intersections) and has its own currency link:Thanks[]. As we all like to share and work for a better future, link:ThankToken[] also wants to support Gradido and therefore has a currency Gradido build-in. This allows the Gradido community to use and utilize the work of this project in order to make Gradido a crypto-currency if they like to.
 
