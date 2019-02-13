@@ -11,7 +11,7 @@ ____
 
 link:ThankToken[] is designed for currencies with _universal income_. Unlike Dollars, Euros, etc. where money is created by debt (negative approach) we create value for each participating person (positive approach). We believe that every person is unique and valuable. Everyone wants to be part of the community and bring in his individual gifts. 
 
-Hence for every participating person value is created continuously in the form of link:ThankToken[]s. When there are more people there is more value in total. This is possible without inflation as the value has a link:NaturalDecay[natural decay].
+Hence every participating person can continuously (daily) generate value in the form of link:ThankToken[]s. When there are more people there is more value in total. This is possible without inflation as the value has a link:NaturalDecay[natural decay].
 
 The universal income is created in the following forms:
 
