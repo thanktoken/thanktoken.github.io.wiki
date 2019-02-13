@@ -21,3 +21,4 @@ Gradido differs from link:Thanks[] in the following aspects:
 * link:PersonIncome[person income] is not unconditional
 * link:UniversalIncome[universal income] does not differ between children and adults
 * Each of the three forms of link:UniversalIncome[universal income] create 1000 Gradido per month
+* Additional aspects beyond the crypto-currency may not apply or are not agreed (e.g. link:LandReform[land reform])
