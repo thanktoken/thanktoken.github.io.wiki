@@ -1,0 +1,63 @@
+:toc: macro
+toc::[]
+:idprefix:
+:idseparator: -
+
+= Public Ledger
+
+A key concept of most crypto-currencies is to have the ledger with all values and transactions public and visible for everyone. All the data is stored redundantly on multiple computer _nodes_ around the world. The public ledger of link:ThankToken[] is composed of the following data:
+
+* core data with link:ThankToken[]s and their link:ThankTransaction[transactions]
+* link:IdentityDirectory[identity directory] with the link:Identity[identities]
+* link:ThankMessage[]s that are only transient for communication to the nodes of the ledger
+
+== Partitioning
+
+This public ledger data of ThankToken is partitioned by version, algorithm, currency, age, and link:ThankLocation[location]. Therefore, you can contribute a node e.g. only for your link:ThankLocation#Region[region] that you want to support. This massively reduces the size of the data you need to process and makes the system more scaleable.
+
+A node that only wants to participate for data from the link:ThankLocation#Region[region] `9F2C4M` (Frankfurt, Germany), for tokens of version `v002` or higher with the algorithm `c22519` or `s256k1` that have been created after 31th of January 2020 at 23:59:59 would use to following configuration:
+
+```
+{
+  "location":{"val":"9F2C4M"},
+  "version":{"min":"v002"},
+  "algorithm":{"list":["c25519","s256k1"]}
+  "timestamp":{"min":"20200131235959.9999"}
+}
+```
+
+== API
+
+The API of the link:ThankToken[] nodes has the following scheme:
+
+```
+https://«hostname»/«http-verb»/«version»/«location»/«entity»/«details»
+```
+
+.Segments of REST API
+[options="header"]
+|====
+|*Segment*|*Description*|*Example*
+|«hostname»|DNS name or IP of the server|`thanks.net`
+|«http-verb»|`GET` for "static" reading, `POST` for dynamic requests|`GET`
+|«version»|The link:ThankVersion[]|`v2`
+|«location»|The path of the link:ThankLocation[], typically `«sector»/«area»/«region»`|`87/G7/MX`
+|«entity»|The requested object type.|`token`
+|«detail»|The further API path|`Thanks/2020/01/31/`
+|====
+
+=== Get Token
+
+```
+https://«hostname»/GET/«version»/«location»/token/«currency»/«timestamp»/«object»
+```
+
+.Specific segments of GET token
+[options="header"]
+|====
+|*Segment*|*Description*|*Example*
+|«currency»|The requested currency.|`Thanks`
+|«timestamp»|The creation timestamp from the token header in the form `«YYYY»/«dd»/«mm»`|`2020/01/31/`
+|====
+
+
