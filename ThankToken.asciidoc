@@ -5,7 +5,21 @@ toc::[]
 
 = ThankToken
 
-A ThankToken is used to represent an atomic initial amount of a specific currenry. It consists of a header and a list of link:ThankTransaction[transactions].
+A ThankToken is used to represent an atomic amount of a specific currenry. It is the digital equivalent of a coin. To own more value you need to own more ThankTokens. Even though ThankToken is a crypto-currency it has no https://en.wikipedia.org/wiki/Blockchain[blockchain] but each ThankToken has its own chain of transactions.
+
+In a nutshell this works with the following principles:
+
+* Each link:ThankToken[] represents a specific value and is stored in a public link:DistributedLedger[distributed ledger] using link:Secure[cryptographic algorithms].
+* Each link:ThankToken[] has a single owner at a point of time.
+* A link:ThankTransaction[] transfers a link:ThankToken[] from one owner to another. It therefore contains the public key of the new owner and is signed with the private key of the previous owner.
+* For each link:ThankToken[] the correpsonding link:ThankTransaction[]s build a crypto-chain and audit-trail of the token. The current owner is the recipient from the last link:ThankTransaction[] in the chain.
+* A link:ThankToken[] has a currency. According to the currency the creation and value calculation can differ. This allows to reuse the same technological core for different currencies. 
+** The default currency is _link:Thanks[]_ and is created per person as link:UniversalIncome[universal income] (income for link:PersonIncome[person], link:CommunityIncome[community] and link:Sustainability[sustainability]). It slowly looses its value over time based on the principle of link:NaturalDecay[natural decay].
+** Also _link:Vote[]_ is a currency that supports direct democratic decisions on the same protocol and technology.
+* Using specific transactions a link:ThankToken[] can be link:ThankMessageTokenFork[forked] (split) into or link:ThankMessageTokenMerge[merged] with other link:ThankToken[]s. This supports transferal of small amounts of value ("micro-payment") as well as reducing waste (storage, bandwidth and computing power) by renewing tokens and getting rid of old data on the long term.
+
+=== Technical Details
+A ThankToken consists of a header and a list of link:ThankTransaction[transactions].
 
 == Header
 The header has the following properties:
