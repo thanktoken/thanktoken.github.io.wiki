@@ -40,7 +40,7 @@ https://«hostname»/«http-verb»/«version»/«location»/«entity»/«details
 |*Segment*|*Description*|*Example*
 |«hostname»|DNS name or IP of the server|`thanks.net`
 |«http-verb»|`GET` for "static" reading, `POST` for dynamic requests|`GET`
-|«version»|The link:ThankVersion[]|`v2`
+|«version»|The link:ThankVersion[]|`v002`
 |«location»|The path of the link:ThankLocation[], typically `«sector»/«area»/«region»`|`87/G7/MX`
 |«entity»|The requested object type.|`token`
 |«detail»|The further API path|`Thanks/2020/01/31/`
