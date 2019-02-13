@@ -9,7 +9,7 @@ ____
 You are unique and valuable!
 ____
 
-link:ThankToken[] is designed for currencies with _universal income_. Unlike Dollars, Euros, etc. where money is created by debt (negative approach) we create value for each participating person as part of the community (positive approach). We believe that every person is unique and valuable. Everyone wants to be part of the community and bring in his individual gifts. 
+link:ThankToken[] is designed for currencies with _universal income_. Unlike Dollars, Euros, etc. where money is created by debt (negative approach) we create value for each participating person (positive approach). We believe that every person is unique and valuable. Everyone wants to be part of the community and bring in his individual gifts. 
 
 Hence for every participating person value is created continuously in the form of link:ThankToken[]s. When there are more people there is more value in total. This is possible without inflation as the value has a link:NaturalDecay[natural decay].
 
