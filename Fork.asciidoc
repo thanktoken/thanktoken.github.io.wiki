@@ -1,3 +1,8 @@
+:toc: macro
+toc::[]
+:idprefix:
+:idseparator: -
+
 = Fork of a ThankToken
 
 .Fork
