@@ -12,7 +12,9 @@ ____
 
 image:https://thanktoken.github.io/img/fair.jpg["fair"]
 
-Our current monetary system has caused enormous progress in technology during the last century. We have increased our efficiency of producing goods including food by a magnitude in the last decades. But...
+Our current monetary system has caused enormous progress in technology during the last century. We have increased our efficiency of producing goods including food by a magnitude in the last decades. But there is a huge problem.
+
+== The Problem
 
 [quote, United Nations, https://news.un.org/en/story/2018/09/1019602]
 ____
@@ -28,8 +30,11 @@ If we open our eyes we can also see that:
 * the richest eight people own more value than the poorest 50% of the entire mankind
 * millions of people have nothing to live from
 
+Currently it is possible to inherit enourmous ammounts of money. Families can live from the interest and dividend created from it. On the other hand other people grow up poor and have almost nothing to live. https://www.oxfam.org/[Oxfam] is showing the massive inequality caused by our current monetary system.
+
 Don't you agree that we have a severe problem of sharing the values we have on our planet? We all have enough value on our planet so if we do not change this now, we are murderers.
 
-== How to change
+== The solution
 link:ThankToken[] is designed for social justice and fairness. It is creating value by link:UniversalIncome[universal income]. The link:PersonIncome[person income] gives every person a right to be and live. Still people can be more rich or more poor but everyone gets the same chances. link:NaturalDecay[Natural decay] will prevent a fixed or even widening gap between rich and poor.
+With a link:NaturalDecay[natural decay] it will not make sense to hoard millions or billions anymore. It can still make sense to gather value to be prepared for hard times and the unexpected.
 As people might want to escape the link:NaturalDecay[natural decay] in buying land we also do the link:LandReform[land reform process] that will turn land into a public good.
