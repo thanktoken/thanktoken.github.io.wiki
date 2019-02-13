@@ -7,7 +7,7 @@ toc::[]
 
 In the context of cryptocurrencies an _identity_ is a key pair consisting of a private and a public key (see https://en.wikipedia.org/wiki/Public-key_cryptography[public key cryptography]). The private key has to be kept secret while the public key is exposed to others. Therefore the public key is the official reference to an identity. The private key belongs to the public key via some mathematical correlation. As the private key can not be derived from the public key (except with immense computing power) the owner of a public key is only the person owning the private key. He can prove this to the public by a https://en.wikipedia.org/wiki/Digital_signature[digital signature]. This principle is used by any crypto-currency.
 
-For link:ThankToken[] there are different types of such identities. These are described in the following sections. All except the first one have to be published to the link:IdentitityDirectory[identity directory].
+For link:ThankToken[] there are different types of such identities. These are described in the following sections. All except the first one have to be published to the link:IdentityDirectory[identity directory].
 
 == Pseudonymous Identity
 For regular daily and private payments you can use any generated identity. By default you stay _pseudonymous_ with such transactions. Therefore an identity not published on the identity directory is called _pseudonymous identity_. Like in other cryptocurrencies you can not tell which natural person is behind which _identity_. Of course if you buy something from a person you know or that knows you, this knowledge could be revealed and associated with the identity (public key). So you can only stay anonymous if you take according care.
