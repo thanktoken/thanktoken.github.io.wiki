@@ -1,0 +1,12 @@
+:toc: macro
+toc::[]
+:idprefix:
+:idseparator: -
+
+= Renewal
+
+A link:ThankToken[] can be _renewed_. This means that one or multiple old token(s) are "destroyed" while new token(s) are created. There are special forms of link:ThankTransaction[transactions] to "destroy" a link:ThankToken[] by setting the public key of the receipient to `null` and linking this with other tokens to destroy or create as replacement according to strict rules forming a circular chain.
+link:ThankToken[] defines two types of renewals:
+
+* link:Fork[]: split an owned link:ThankToken[] into multiple new link:ThankToken[]s (e.g. split a token of `1 Thanks` into two tokens of `0.5 Thanks` each)
+* link:Merge[]: merge multiple owned link:ThankToken[]s into a single new link:ThankToken[] (e.g. merge two tokens of `0.5 Thanks` each into one token of `1 Thanks`)
