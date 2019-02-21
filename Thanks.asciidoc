@@ -33,13 +33,15 @@ If you want a metaphor for this you can think of a link:ThankToken[] as a coin t
 
 Each person creates new link:ThankToken[]s per day:
 
-* link:ThankTarget#p3[P3]: One link:ThankToken[] for link:PersonIncome[person income]
-* link:ThankTarget#c0[C0]: One link:ThankToken[] for link:CommunityIncome[community income] of his link:ThankLocation#region[Region]
-* link:ThankTarget#c1[C1]: One link:ThankToken[] for link:CommunityIncome[community income] of his link:ThankLocation#area[Area]
-* link:ThankTarget#c2[C2]: One link:ThankToken[] for link:CommunityIncome[community income] of his link:ThankLocation#sector[Sector]
-* link:ThankTarget#s0[S0]: One link:ThankToken[] for link:SustainabilityIncome[sustainability income] of his link:ThankLocation#region[Region]
-* link:ThankTarget#s1[S1]: One link:ThankToken[] for link:SustainabilityIncome[sustainability income] of his link:ThankLocation#area[Area]
-* link:ThankTarget#s2[S2]: One link:ThankToken[] for link:SustainabilityIncome[sustainability income] of his link:ThankLocation#sector[Sector]
+* link:ThankTarget#p3[P4]: One link:ThankToken[] for link:PersonIncome[person income]
+* link:ThankTarget#c0[C3]: One link:ThankToken[] for link:CommunityIncome[community income] of his link:ThankLocation#region[Region]
+* link:ThankTarget#c1[C2]: One link:ThankToken[] for link:CommunityIncome[community income] of his link:ThankLocation#area[Area]
+* link:ThankTarget#c2[C1]: One link:ThankToken[] for link:CommunityIncome[community income] of his link:ThankLocation#sector[Sector]
+* link:ThankTarget#c2[C0]: One link:ThankToken[] for link:CommunityIncome[community income] for the world
+* link:ThankTarget#s0[S3]: One link:ThankToken[] for link:SustainabilityIncome[sustainability income] of his link:ThankLocation#region[Region]
+* link:ThankTarget#s1[S2]: One link:ThankToken[] for link:SustainabilityIncome[sustainability income] of his link:ThankLocation#area[Area]
+* link:ThankTarget#s2[S1]: One link:ThankToken[] for link:SustainabilityIncome[sustainability income] of his link:ThankLocation#sector[Sector]
+* link:ThankTarget#s2[S1]: One link:ThankToken[] for link:SustainabilityIncome[sustainability income] of the world
 
 === Creation for adults
 The amount of these tokens is defined by the following table for an adult (person of the age of at least 18 years):
@@ -47,14 +49,16 @@ The amount of these tokens is defined by the following table for an adult (perso
 [cols=">,>,>,>", options="header"]
 |===
 |*Target*|*Amount/day* |*Amount/30 days*|*Amount/365 days*
-|P3      |`33.33333333`|  `999.99999999`|`12166,66666545`
-|C0      |`11.11111111`|  `333.33333333`| `4055,55555515`
-|C1      |`11.11111111`|  `333.33333333`| `4055,55555515`
-|C2      |`11.11111111`|  `333.33333333`| `4055,55555515`
-|S0      |`11.11111111`|  `333.33333333`| `4055,55555515`
-|S1      |`11.11111111`|  `333.33333333`| `4055,55555515`
-|S2      |`11.11111111`|  `333.33333333`| `4055,55555515`
-|*total* |`99.99999999`| `2999,99999997`|`36499,99999635`
+|P3      |`32`|`0960`|`11680`
+|C0      |`02`|`0060`|`00730`
+|C1      |`04`|`0120`|`01460`
+|C2      |`08`|`0240`|`02920`
+|C3      |`16`|`0480`|`05840`
+|S0      |`02`|`0060`|`00730`
+|S1      |`04`|`0120`|`01460`
+|S2      |`08`|`0240`|`02920`
+|S3      |`16`|`0480`|`05840`
+|*total* |`92`|`2760`|`33580`
 |===
 
 So roughly every adult can generate an amount of ~1000 `Thanks` per month. Also he generates an amount of ~1000 `Thanks` per month as community income for his region. He generates another ~1000 `Thanks` for the sustainability funds of his region.
@@ -71,12 +75,14 @@ Also every child (person under 18 years) can generate link:ThankToken[]s per day
 [cols=">,>,>,>", options="header"]
 |===
 |*Target*|*Amount/day* |*Amount/30 days*|*Amount/365 days*
-|P3      |`16.66666666`|  `499,99999980`| `6083,33333090`
-|C0      | `5.55555555`|  `166,66666650`| `2027,77777575`
-|C1      | `5.55555555`|  `166,66666650`| `2027,77777575`
-|C2      | `5.55555555`|  `166,66666650`| `2027,77777575`
-|S0      | `5.55555555`|  `166,66666650`| `2027,77777575`
-|S1      | `5.55555555`|  `166,66666650`| `2027,77777575`
-|S2      | `5.55555555`|  `166,66666650`| `2027,77777575`
-|*total* |`49,99999996`| `1499,99999880`|`18249,99998540`
+|P3      |`16`|`0480`|`05840`
+|C0      |`01`|`0030`|`00365`
+|C1      |`02`|`0060`|`00730`
+|C2      |`04`|`0120`|`01460`
+|C3      |`08`|`0240`|`02920`
+|S0      |`01`|`0030`|`00365`
+|S1      |`02`|`0060`|`00730`
+|S2      |`04`|`0120`|`01460`
+|S3      |`08`|`0240`|`02920`
+|*total* |`46`|`1380`|`16790`
 |===
