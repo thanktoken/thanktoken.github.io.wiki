@@ -56,7 +56,7 @@ The amounts for the different income is defined by the following table:
 [cols=">,>,>,>,>,>,>", options="header"]
 |===
 | 3+| Adults 3+| Children
-|*Target*|*Amount/day* |*Amount/30 days*|*Amount/365 days*||*Amount/day* |*Amount/30 days*|*Amount/365 days*
+|*Target*|*Amount/day* |*Amount/30 days*|*Amount/365 days*|*Amount/day* |*Amount/30 days*|*Amount/365 days*
 |P3      |`32`|`0960`|`11680`|`16`|`0480`|`05840`
 |C3      |`16`|`0480`|`05840`|`08`|`0240`|`02920`
 |C2      |`08`|`0240`|`02920`|`04`|`0120`|`01460`
