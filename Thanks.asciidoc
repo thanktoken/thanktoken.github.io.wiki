@@ -73,7 +73,7 @@ So roughly every adult can generate an amount of almost 1000 `Thanks` per month 
 
 === Balance projection
 
-To get an idea of the balance for the income of the different levels we draw a projection if every human would already participate in the system. In average we have a ration of `1:2` from children to adults on our overall population of 7.500.000.000 people on our planet. Hence the balances are estimated (excluding link:NaturalDecay[natural decay] for simplification) as following:
+To get an idea of the balance for the income of the different levels we draw a projection if every human would already participate in the system. In average we have a ration of `1:2` from children to adults with an overall population of 7.500.000.000 people on our planet. Hence the balances are estimated (excluding link:NaturalDecay[natural decay] for simplification) by the following examples:
 
 * C3/S3: `4.927.500.000` Thanks in total per year for a (crowded) region with `500.000` inhabitants
 * C2/S2: `87.600.000.000` Thanks in total per year for a (crowded) area with `20.000.000` inhabitants
