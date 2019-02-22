@@ -31,7 +31,7 @@ If you want a metaphor for this you can think of a link:ThankToken[] as a coin t
 
 == Creation
 
-Each person creates new link:ThankToken[]s per day:
+Each person creates new link:ThankToken[]s per day (see link:UniversalIncome[universal income]):
 
 * `P4`: One link:ThankToken[] for link:PersonIncome[person income]
 * `C3`: One link:ThankToken[] for link:CommunityIncome[community income] of his link:ThankLocation#region[Region]
@@ -43,46 +43,30 @@ Each person creates new link:ThankToken[]s per day:
 * `S1`: One link:ThankToken[] for link:SustainabilityIncome[sustainability income] of his link:ThankLocation#sector[Sector]
 * `S0`: One link:ThankToken[] for link:SustainabilityIncome[sustainability income] of the world
 
-=== Creation for adults
-The amount of these tokens is defined by the following table for an adult (person of the age of at least 18 years):
+With this approach every person is valuable and continuously generates value. Because of link:PersonIncome[person income] there is no more need for things such as `unemployment benefit` with all its complex regulations. As also other value is generated, this forms a potential earning for everyone what will result in jobs and additional earnings for everybody willing and able to work for it. The link:CommunityIncome[community income] can be used for all kind of infrastructure and governmental projects. It is value from the community for the community. There is no need for VAT or income tax.
+As the same huge value is also generated as link:SustainabilityIncome[sustainability income] there is no excuse anymore not to save our planet and rescue nature and species.
+As the value of Thanks slowly decreases over time (see link:NaturalDecay[natural decay]) there is no need for wealth tax or estate duties. While everyone can still put effot to maximize his amount of Thanks and be potentially the one with the highes balance over time Thanks will slowly level out such inequality. However, unlike in communism, you will still directly benefit from diligence, earning and having more value. There will still be free markets and prices according to supply and demand.
 
-[cols=">,>,>,>", options="header"]
+=== Income for children and adults
+Not only adults but also children (persons under 18 years) can generate link:ThankToken[]s per day. Unless a child is old enough it can be represented by their parents (that can generate and manage the income). This also replaces things like child benefit and honors one of the most important jobs of our society: _upbringing of children_. However, this is only good to a certain degree. We do have a problem of overpopulation and if children would immediately get the same income as adults this could create too much incentive for getting many children. Therefore children can only generate less value.
+
+=== Creation amounts
+The amounts for the different income is defined by the following table:
+
+[cols=">,>,>,>,>,>,>", options="header"]
 |===
-|*Target*|*Amount/day* |*Amount/30 days*|*Amount/365 days*
-|P3      |`32`|`0960`|`11680`
-|C3      |`16`|`0480`|`05840`
-|C2      |`08`|`0240`|`02920`
-|C1      |`04`|`0120`|`01460`
-|C0      |`02`|`0060`|`00730`
-|S3      |`16`|`0480`|`05840`
-|S2      |`08`|`0240`|`02920`
-|S1      |`04`|`0120`|`01460`
-|S0      |`02`|`0060`|`00730`
-|*total* |`92`|`2760`|`33580`
+| 3+| Adults 3+| Children
+|*Target*|*Amount/day* |*Amount/30 days*|*Amount/365 days*||*Amount/day* |*Amount/30 days*|*Amount/365 days*
+|P3      |`32`|`0960`|`11680`|`16`|`0480`|`05840`
+|C3      |`16`|`0480`|`05840`|`08`|`0240`|`02920`
+|C2      |`08`|`0240`|`02920`|`04`|`0120`|`01460`
+|C1      |`04`|`0120`|`01460`|`02`|`0060`|`00730`
+|C0      |`02`|`0060`|`00730`|`01`|`0030`|`00365`
+|S3      |`16`|`0480`|`05840`|`08`|`0240`|`02920`
+|S2      |`08`|`0240`|`02920`|`04`|`0120`|`01460`
+|S1      |`04`|`0120`|`01460`|`02`|`0060`|`00730`
+|S0      |`02`|`0060`|`00730`|`01`|`0030`|`00365`
+|*total* |`92`|`2760`|`33580`|`46`|`1380`|`16790`
 |===
 
-So roughly every adult can generate an amount of ~1000 `Thanks` per month. Also he generates an amount of ~1000 `Thanks` per month as community income for his region. He generates another ~1000 `Thanks` for the sustainability funds of his region.
-
-With this approach every person is valuable and generates value. Because of link:PersonIncome[person income] there is no more need for things such as `unemployment benefit` with all its complex regulations. As also other value is generated, this forms a potential earning for everyone what will result in jobs and additional earnings for everybody willing and able to work for it. The link:CommunityIncome[community income] can be used for all kind of infrastructure and governmental projects. It is value from the community for the community. There is no need for VAT or income tax.
-As the same huge value is also generated for link:SustainabilityIncome[sustainability income] there is no excuse anymore not to save our planet and rescue nature and species.
-As the value of Thanks slowly decreases over time (see xref:value[value]) there is no need for wealth tax or estate duties. While everyone can still put effot to maximize his amount of Thanks and be potentially the one with the highes balance over time Thanks will slowly level out such inequality. However, unlike in communism, you will still directly benefit from earning and having more value. There will still be free markets and prices according to supply and demand.
-
-=== Creation for children
-
-Also every child (person under 18 years) can generate link:ThankToken[]s per day just like an adult. Unless the child is old enough it can be represented by their parents (that can generate and manage the income). This also replaces things like child benefit and honors one of the most important jobs of our society: _upbringing of children_. However, we do have a problem of overpopulation and in a system with natural decay one of the best ways to get more income is getting children. This is only good to a certain degree. If children would immediately get the same income as adults this would create too much incentive to get many children. Therefore children can only generate less value as defined by the following table:
-
-.Income for children
-[cols=">,>,>,>", options="header"]
-|===
-|*Target*|*Amount/day* |*Amount/30 days*|*Amount/365 days*
-|P3      |`16`|`0480`|`05840`
-|C3      |`08`|`0240`|`02920`
-|C2      |`04`|`0120`|`01460`
-|C1      |`02`|`0060`|`00730`
-|C0      |`01`|`0030`|`00365`
-|S3      |`08`|`0240`|`02920`
-|S2      |`04`|`0120`|`01460`
-|S1      |`02`|`0060`|`00730`
-|S0      |`01`|`0030`|`00365`
-|*total* |`46`|`1380`|`16790`
-|===
+So roughly every adult can generate an amount of ~1000 `Thanks` per month. Also he generates an amount of ~1000 `Thanks` per month as link:CommunityIncome[community income] as well as for the link:SustainabilityIncome[sustainability income].
