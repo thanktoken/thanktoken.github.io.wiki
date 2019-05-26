@@ -53,10 +53,10 @@ The amounts for the different income is defined by the following table:
 | 3+| Amount (Adults) 3+| Amount (Children)
 |*Target*|*/day* |*/30 days*|*/365 days*|*/day* |*/30 days*|*/365 days*
 |link:PersonIncome[person income] (P4) |`32`|`0960`|`11680`|`16`|`0480`|`05840`
-|link:ThankLocation#region[region] link:CommunityIncome[community income] (C3) |`16`|`0480`|`05840`|`08`|`0240`|`02920`
-|link:ThankLocation#area[area] link:CommunityIncome[community income] (C2) |`09`|`0240`|`02920`|`04`|`0120`|`01460`
-|link:ThankLocation#sector[sector] link:CommunityIncome[community income] (C1) |`04`|`0120`|`01460`|`02`|`0060`|`00730`
-|world link:CommunityIncome[community income] (C0) |`02`|`0060`|`00730`|`01`|`0030`|`00365`
+|link:ThankLocation#region[region] link:CommunityIncome[income] (C3) |`16`|`0480`|`05840`|`08`|`0240`|`02920`
+|link:ThankLocation#area[area] link:CommunityIncome[income] (C2) |`09`|`0240`|`02920`|`04`|`0120`|`01460`
+|link:ThankLocation#sector[sector] link:CommunityIncome[income] (C1) |`04`|`0120`|`01460`|`02`|`0060`|`00730`
+|world link:CommunityIncome[income] (C0) |`02`|`0060`|`00730`|`01`|`0030`|`00365`
 |*total* |`92`|`2760`|`33580`|`46`|`1380`|`16790`
 |===
 
