@@ -38,13 +38,8 @@ Each person creates new link:ThankToken[]s per day (see link:UniversalIncome[uni
 * `C2`: One link:ThankToken[] for link:CommunityIncome[community income] of his link:ThankLocation#area[Area]
 * `C1`: One link:ThankToken[] for link:CommunityIncome[community income] of his link:ThankLocation#sector[Sector]
 * `C0`: One link:ThankToken[] for link:CommunityIncome[community income] for the world
-* `S3`: One link:ThankToken[] for link:SustainabilityIncome[sustainability income] of his link:ThankLocation#region[Region]
-* `S2`: One link:ThankToken[] for link:SustainabilityIncome[sustainability income] of his link:ThankLocation#area[Area]
-* `S1`: One link:ThankToken[] for link:SustainabilityIncome[sustainability income] of his link:ThankLocation#sector[Sector]
-* `S0`: One link:ThankToken[] for link:SustainabilityIncome[sustainability income] of the world
 
 With this approach every person is valuable and continuously generates value. Because of link:PersonIncome[person income] there is no more need for things such as `unemployment benefit` with all its complex regulations. As also other value is generated, this forms a potential earning for everyone what will result in jobs and additional earnings for everybody willing and able to work for it. The link:CommunityIncome[community income] can be used for all kind of infrastructure and governmental projects. It is value from the community for the community. There is no need for VAT or income tax.
-As the same huge value is also generated as link:SustainabilityIncome[sustainability income] there is no excuse anymore not to save our planet and rescue nature and species.
 As the value of Thanks slowly decreases over time (see link:NaturalDecay[natural decay]) there is no need for wealth tax or estate duties. While everyone can still put effot to maximize his amount of Thanks and be potentially the one with the highes balance over time Thanks will slowly level out such inequality. However, unlike in communism, you will still directly benefit from diligence, earning and having more value. There will still be free markets and prices according to supply and demand.
 
 === Income for children and adults
@@ -62,21 +57,17 @@ The amounts for the different income is defined by the following table:
 |C2      |`09`|`0240`|`02920`|`04`|`0120`|`01460`
 |C1      |`04`|`0120`|`01460`|`02`|`0060`|`00730`
 |C0      |`02`|`0060`|`00730`|`01`|`0030`|`00365`
-|S3      |`16`|`0480`|`05840`|`08`|`0240`|`02920`
-|S2      |`09`|`0240`|`02920`|`04`|`0120`|`01460`
-|S1      |`04`|`0120`|`01460`|`02`|`0060`|`00730`
-|S0      |`02`|`0060`|`00730`|`01`|`0030`|`00365`
 |*total* |`92`|`2760`|`33580`|`46`|`1380`|`16790`
 |===
 
-So roughly every adult can generate an amount of almost 1000 `Thanks` per month (`960` in 30 days and `992` in 31 days). Also he generates a similar amount of `Thanks` per month as link:CommunityIncome[community income] as well as for the link:SustainabilityIncome[sustainability income].
+So roughly every adult can generate an amount of almost 1000 `Thanks` per month (`960` in 30 days and `992` in 31 days). Also he generates a similar amount of `Thanks` per month as link:CommunityIncome[community income].
 
 === Balance projection
 
 To get an idea of the balance for the income of the different levels we draw a projection if every human would already participate in the system. In average we have a ration of `1:2` from children to adults with an overall population of 7.500.000.000 people on our planet. Hence the balances are estimated (excluding link:NaturalDecay[natural decay] for simplification) by the following examples:
 
-* C3/S3: `4.927.500.000` Thanks in total per year for a (crowded) region with `500.000` inhabitants
-* C2/S2: `87.600.000.000` Thanks in total per year for a (crowded) area with `20.000.000` inhabitants
-* C1/S1: `219.000.000.000` Thanks in total per year for a sector with `100.000.000` inhabitants
-* C0/S0: `4.562.500.000.000` Thanks in total per year for the entire world
+* C3: `4.927.500.000` Thanks in total per year for a (crowded) region with `500.000` inhabitants
+* C2: `87.600.000.000` Thanks in total per year for a (crowded) area with `20.000.000` inhabitants
+* C1: `219.000.000.000` Thanks in total per year for a sector with `100.000.000` inhabitants
+* C0: `4.562.500.000.000` Thanks in total per year for the entire world
 * P4: `73.000.000.000.000` Thanks in total per year (all people of the world together)
