@@ -15,7 +15,7 @@ To build this code the world is divided into 9x18 `sectors` as squares of the ht
 image:https://thanktoken.github.io/img/OLC/Sectors.png["Sectors of the World", width="450", link="https://thanktoken.github.io/img/OLC/Sectors.png"]
 
 === Area
-Each of this sectors is again divided into 20x20 `areas` as squares with 1˚ each. This is illustrated for the sector `9F` by the following figure:
+Each of these sectors is again divided into 20x20 `areas` as squares with 1˚ each. This is illustrated for the sector `9F` by the following figure:
 image:https://thanktoken.github.io/img/OLC/Areas-Sector9F.png["Areas in sector 9F", width="450", link="https://thanktoken.github.io/img/OLC/Areas-Sector9F.png"]
 
 === Region
