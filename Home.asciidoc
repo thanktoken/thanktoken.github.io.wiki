@@ -12,7 +12,7 @@ link:ThankToken[] and link:Thanks[] have the following benefits:
 * link:Fair[fair]: designed for social justice and fairness.
 * link:Democratic[democratic]: everybody can vote and take influence.
 * link:Community[community-driven]: a bottom-up approach that is as strong as its community.
-* link:Sustainable[sustainable]: live in balance with our planet.
+* link:Sustainable[sustainable]: avoid waste and live in balance with our planet.
 * link:Secure[secure]: based on established cryptograpy with design for upgrading.
 
 == Crypto-Currencies
