@@ -57,7 +57,7 @@ The amounts for the different income is defined by the following table:
 |link:ThankLocation#area[area] link:CommunityIncome[income] (C2) |`09`|`0240`|`02920`|`04`|`0120`|`01460`
 |link:ThankLocation#sector[sector] link:CommunityIncome[income] (C1) |`04`|`0120`|`01460`|`02`|`0060`|`00730`
 |world link:CommunityIncome[income] (C0) |`02`|`0060`|`00730`|`01`|`0030`|`00365`
-|*total* |`92`|`2760`|`33580`|`46`|`1380`|`16790`
+|*total* |`64`|`1952`|`23360`|`32`|`960`|`11680`
 |===
 
 So roughly every adult can generate an amount of almost 1000 `Thanks` per month (`960` in 30 days and `992` in 31 days). Also he generates a similar amount of `Thanks` per month as link:CommunityIncome[community income].
