@@ -20,3 +20,6 @@ There are many different link:CryptoCurrencies[crypto-currencies] already availa
 ThankToken was inspired by http://gradido.net/[gradido] what is based on the concepts of nature and harmony.
 Therefore, ThankToken aims to link:Sustainable#avoid-waste-of-resources[avoid waste of resources]. Value fades slowly over time and also the public storage does not have to grow infinitely but can by design forget very old transactions. This is a brand new concept that is different to blockchains and conventional ledger technology. 
 We even support link:CryptographicUpgrading[cryptographic upgrading].
+
+== Contact
+To get in touch please see link:Discssion[].
