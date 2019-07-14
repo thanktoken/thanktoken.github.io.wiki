@@ -28,6 +28,11 @@ This project is founded on the work of many other people. With this page we want
 * https://en.wikipedia.org/wiki/Satoshi_Nakamoto[Satoshi Nakamoto] - see http://bitcoin.org/[Bitcoin]
 * https://en.wikipedia.org/wiki/Vitalik_Buterin[Vitalik Buterin] - see https://ethereum.org/[Ethereum]
 
+== People who contribute making economy or the world a better place
+
+* https://sites.google.com/site/projektzeitschein/[Kilian Manger] (Projektzeitschein)
+* Konstatin Kirsch and all people http://minutocash.org/[Minuto]
+
 == Image material and other resources
 
 * http://pixabay.com/[Pixabay.com]
