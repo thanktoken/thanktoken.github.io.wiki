@@ -21,6 +21,7 @@ This project is founded on the work of many other people. With this page we want
 * All people behind https://www.monetative.de/[Monetative.de]
 * https://www.wissensmanufaktur.net/andreas-popp/[Andreas Popp] and all people behind https://www.wissensmanufaktur.net[Wissensmanufaktur]
 * Hajo Köhn and all people behind https://neuegeldordnung.de/[NGO]
+* http://www.franzhoermann.com/[Franz Hörmann] and all people behind http://www.informationsgeld.info/[Info-Money]
 
 == Inventors of cryptography and -currencies
 
