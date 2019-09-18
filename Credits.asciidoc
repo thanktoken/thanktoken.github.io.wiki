@@ -31,6 +31,11 @@ This project is founded on the work of many other people. With this page we want
 * https://en.wikipedia.org/wiki/Satoshi_Nakamoto[Satoshi Nakamoto] and all people behind see http://bitcoin.org/[Bitcoin]
 * https://en.wikipedia.org/wiki/Vitalik_Buterin[Vitalik Buterin] and all people behind see https://ethereum.org/[Ethereum]
 
+== Related or similar crypto projects with fair and charitable intend
+
+* https://www.mannabase.com/[Mannabase]
+* https://freecoin.dyne.org/[Freecoin (Dyne)]
+
 == People who contribute making economy or the world a better place
 
 * https://sites.google.com/site/projektzeitschein/[Kilian Manger] (Projektzeitschein)
