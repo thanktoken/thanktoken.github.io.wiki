@@ -22,6 +22,7 @@ This project is founded on the work of many other people. With this page we want
 * https://www.wissensmanufaktur.net/andreas-popp/[Andreas Popp] and all people behind https://www.wissensmanufaktur.net[Wissensmanufaktur]
 * Hajo Köhn and all people behind https://neuegeldordnung.de/[NGO]
 * http://www.franzhoermann.com/[Franz Hörmann] and all people behind http://www.informationsgeld.info/[Info-Money]
+* All people behind https://zoe-institut.de/[Institut für zukunftsfähige Ökonomien (ZOE)]
 
 == Inventors of cryptography and -currencies
 
