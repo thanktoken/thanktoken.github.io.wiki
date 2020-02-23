@@ -8,7 +8,7 @@ toc::[]
 Each link:ThankToken[] carries the `ThankLocation` where it was created. This is a rough geographical location where the  creator of the token is based and registered for his basic income.
 
 == OLC
-The location of an link:Identity[identity] is determined and encoded as an https://en.wikipedia.org/wiki/Open_Location_Code[Open Location Code] (OLC). See also https://plus.codes/[plus.codes] for further details. 
+The location of a (non-pseudonymous) link:Identity[identity] is determined and encoded as an https://en.wikipedia.org/wiki/Open_Location_Code[Open Location Code] (OLC). See also https://plus.codes/[plus.codes] for further details. 
 
 === Sector
 To build this code the world is divided into 9x18 `sectors` as squares of the https://en.wikipedia.org/wiki/World_Geodetic_System[WGS84-Ellipsoid] with 20˚ each. This is illustrated by the following figure:
