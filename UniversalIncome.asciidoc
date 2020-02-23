@@ -17,6 +17,6 @@ The universal income is created in the following forms:
 
 * link:PersonIncome[person income]
 * link:CommunityIncome[community income]
-* link:SustainabilityIncome[sustainability income]
+* optionally for link:https://gradido.net[gradido] link:SustainabilityIncome[sustainability income]
 
  
