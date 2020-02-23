@@ -55,7 +55,7 @@ Therefore each participant has a `belongig` that is a positive factor less or eq
 === Creation amounts
 The amounts for the different income is defined by the following table:
 
-[cols=">,>,>,>,>,>,>", options="header"]
+[options="header"]
 |===
 |*Target*|*/day* |*/30 days*|*/365 days*
 |link:PersonIncome[person income] (P4) |`32`|`0960`|`11680`
