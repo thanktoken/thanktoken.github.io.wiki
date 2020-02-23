@@ -19,7 +19,6 @@ The identity service officers will do the following:
 ** last name (of birth)
 ** date of birth
 ** city of birth
-** Unique identifier of the identity card
 * This hash combined with the current timestamp and the link:ThankLocation#Region[region code]
 * This combination is signed with the private key of the identity service officer dedicated for the identification
 * The signed result is sent as request to the link:GlobalIdentityService[global identity service]
