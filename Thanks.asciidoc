@@ -11,6 +11,11 @@ Thanks is the default currency of link:ThankToken[]. It has the following aspect
 * Each person can continuously xref:creation[create] tokens according to strict rules.
 
 == Value
+
+[quote]
+____
+Value that serves the people rather than money that rules the world!
+____
 The actual value of a link:ThankToken[] in Thanks is not fixed but decreases over time (natural decay).
 The current value is calculated by a fixed formula influenced by the time elapsed since the link:ThankToken[] was created and the number of transactions that have been performed. For `Thanks` the formula looks as following:
 
@@ -42,29 +47,28 @@ Each person creates new link:ThankToken[]s per day (see link:UniversalIncome[uni
 With this approach every person is valuable and continuously generates value. Because of link:PersonIncome[person income] there is no more need for things such as `unemployment benefit` with all its complex regulations. As also other value is generated, this forms a potential earning for everyone what will result in jobs and additional earnings for everybody willing and able to work for it. The link:CommunityIncome[community income] can be used for all kind of infrastructure and governmental projects. It is value from the community for the community. There is no need for VAT or income tax.
 As the value of Thanks slowly decreases over time (see link:NaturalDecay[natural decay]) there is no need for wealth tax or estate duties. While everyone can still put effot to maximize his amount of Thanks and be potentially the one with the highes balance over time Thanks will slowly level out such inequality. However, unlike in communism, you will still directly benefit from diligence, earning and having more value. There will still be free markets and prices according to supply and demand.
 
-=== Income for children and adults
-Not only adults but also children (persons under 18 years) can generate link:ThankToken[]s per day. Unless a child is old enough it can be represented by their parents (that can generate and manage the income). This also replaces things like child benefit and honors one of the most important jobs of our society: _upbringing of children_. However, this is only good to a certain degree. We do have a problem of overpopulation and if children would immediately get the same income as adults this could create too much incentive for getting many children. Therefore children can only generate less value.
+=== Income
+Every participating person can generate link:ThankToken[]s per day. A child can be represented by its parents or a person may be represented by a banking service company (that can generate the income). This income also replaces things like child benefit and honors one of the most important jobs of our society: _upbringing of children_. However, this is only good to a certain degree. We do have a problem of overpopulation and if children would immediately get the same income as adults this could create too much incentive for getting many children. Therefore children can only generate less value. Also adults joining from external (the current monetary system with Dollars, etc.) will start with less income. Therefore each participant has a `belongig` that is a positive factor less or equal to `1`, where `1` means you can generate '100%' of the defined income (see below) and e.g. `0.1` means you can only generate `10%` of it. This factor is *not* related to your performance but to your belonging and commitment to the community of `ThankToken`. The `belonging` is stored with his link:Identity#person-identity[person identity] so the income creation can easily be validated. It gets adopted every year when this identity is renewed. For simplicity you can assume that the `belonging` increases by `0.05` per year that you are part of the `ThankToken` community. However, it also relates how much you are still bound outside (owning land, traditional money, or other possession that you did not bring into the community).
 
 === Creation amounts
 The amounts for the different income is defined by the following table:
 
 [cols=">,>,>,>,>,>,>", options="header"]
 |===
-| 3+| Amount (Adults) 3+| Amount (Children)
-|*Target*|*/day* |*/30 days*|*/365 days*|*/day* |*/30 days*|*/365 days*
-|link:PersonIncome[person income] (P4) |`32`|`0960`|`11680`|`16`|`0480`|`05840`
-|link:ThankLocation#region[region] link:CommunityIncome[income] (C3) |`16`|`0480`|`05840`|`08`|`0240`|`02920`
-|link:ThankLocation#area[area] link:CommunityIncome[income] (C2) |`09`|`0240`|`02920`|`04`|`0120`|`01460`
-|link:ThankLocation#sector[sector] link:CommunityIncome[income] (C1) |`04`|`0120`|`01460`|`02`|`0060`|`00730`
-|world link:CommunityIncome[income] (C0) |`02`|`0060`|`00730`|`01`|`0030`|`00365`
-|*total* |`64`|`1952`|`23360`|`32`|`960`|`11680`
+|*Target*|*/day* |*/30 days*|*/365 days*
+|link:PersonIncome[person income] (P4) |`32`|`0960`|`11680`
+|link:ThankLocation#region[region] link:CommunityIncome[income] (C3) |`16`|`0480`|`05840`
+|link:ThankLocation#area[area] link:CommunityIncome[income] (C2) |`09`|`0240`|`02920`
+|link:ThankLocation#sector[sector] link:CommunityIncome[income] (C1) |`04`|`0120`|`01460`
+|world link:CommunityIncome[income] (C0) |`02`|`0060`|`00730`
+|*total* |`64`|`1952`|`23360`
 |===
 
-So roughly every adult can generate an amount of almost 1000 `Thanks` per month (`960` in 30 days and `992` in 31 days). Also he generates a similar amount of `Thanks` per month as link:CommunityIncome[community income].
+So roughly every participant wiht a `belonging` of `1` can generate an amount of `960 Thanks` per 30 days (roughly 1000 Thanks/month). Also he generates a similar amount of `Thanks` per month as link:CommunityIncome[community income].
 
 === Balance projection
 
-To get an idea of the balance for the income of the different levels we draw a projection if every human would already participate in the system. In average we have a ration of `1:2` from children to adults with an overall population of 7.500.000.000 people on our planet. Hence the balances are estimated (excluding link:NaturalDecay[natural decay] for simplification) by the following examples:
+To get an idea of the balance for the income of the different levels we draw a projection if every human would already participate with full `belonging` to `ThankToken`. In average we assume a ration of `1:2` from children to adults with an overall population of 7.500.000.000 people on our planet. Hence the balances are estimated (excluding link:NaturalDecay[natural decay] for simplification) by the following examples:
 
 * C3: `4.927.500.000` Thanks in total per year for a (crowded) region with `500.000` inhabitants
 * C2: `87.600.000.000` Thanks in total per year for a (crowded) area with `20.000.000` inhabitants
