@@ -12,7 +12,7 @@ With our current monetary system we are on our way to ruin our planet and thereb
 ____
 There is no more excuse not to save our planet!
 ____
-All link:ThankTransaction[transactions] transfering link:ThankToken[]s from the sustainability fund to someone else are transparent on the public ledger. There is a law forcing that only certified companies can receive it and they make their public key visible and can not stay anonymous. Everybody can see which company received what amount of money. Everybody can control that the money is actually used for what it is designated for: sustainability. The government has to operate and pay companies that control this and do the certification of sustainable companies according to strict and transparent rules.
+All link:ThankTransaction[transactions] transfering tokens from the sustainability fund to someone else are transparent on the public ledger. There is a law forcing that only certified companies can receive it and they make their public key visible and can not stay anonymous. Everybody can see which company received what amount of money. Everybody can control that the money is actually used for what it is designated for: sustainability. The government has to operate and pay companies that control this and do the certification of sustainable companies according to strict and transparent rules.
 
 == Why is ThankToken not using sustainability income?
 
@@ -24,4 +24,4 @@ We have been discussing the for a long time but came to the believe that sustain
 * Implementing this into e.g. (digital) currency causes immense complexity and would require political institutions making such decisions what is sustainable and certify companies.
 * And how would you deal with the question if a companies was certified and then does something bad? Would you revoke the certification with immediate implications on transactions?
 
-After all this is causing immense problems, questions, and complexity. We instead came to the believe that it is smarter to let give the people a real link:Democratic[democracy] so all the people decide rather than a political institution that might end up with lobbying and bribe. If the majority of the people understands that we have to rescue our planet and they also have the power (in form of value or link:ThankToken[]s) to do so, this will be sufficient.
+After all this is causing immense problems, questions, and complexity. We instead came to the believe that it is smarter to let give the people a real link:Democratic[democracy] so all the people decide rather than a political institution that might end up with lobbying and bribe. If the majority of the people understands that we have to rescue our planet and they also have the power (in form of value or link:Thanks[]) to do so, this will be sufficient.
