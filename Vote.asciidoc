@@ -20,7 +20,7 @@ A truly democratic vote requires the following aspects:
 * *secret* - every person can keep his vote secret
 * *general* - every person (adult) can participate and vote
 * *equal* - every vote counts equally, no person has more influence with his vote than another independend of money or power
-* *direct* - every person diretly votes for the end result. Ideally not even in a political candidate but in the decision itself.
+* *direct* - every person diretly votes for the end result. To build the government by direclty selecting the candidates and even better for spending community income by directly participating in the decision what to fund itself.
 * *accurate* - every vote has to be properly taken into account and the end-result is the correct outcome of all votes
 * *transparent* - every person can verify that his vote was properly accounted
 
