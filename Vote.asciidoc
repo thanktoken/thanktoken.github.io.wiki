@@ -6,7 +6,7 @@ toc::[]
 = Vote
 
 A vote is a build-in currency of link:ThankToken[]. It supports democratic decisions based on the same infrastructure.
-A particular vote is publically announced and each voting option (e.g. a party or a candidate) is represented by a public key. A person votes by link:ThankTransaction[transfering] his vote token to one of these public keys before the initially announced voting deadline. 
+A particular vote is publically announced and each voting option (e.g. a party or a candidate) is represented by a public key (or more precisely its ID). A person votes by link:ThankTransaction[transfering] his vote token to one of these public keys before the initially announced voting deadline. 
 
 == Value
 
@@ -14,4 +14,16 @@ The amount of a vote token is always `1` as we believe in the democratic vote pr
 
 == Creation
 
-TODO to adress the democratic vote pricipal of _anonymity_, TODO
+A truly democratic vote requires the following aspects:
+
+* *free* - every person is free to vote according to his personal belief, no externals shall take preassure or force on him
+* *secret* - every person can keep his vote secret
+* *general* - every person (adult) can participate and vote
+* *equal* - every vote counts equally, no person has more influence with his vote than another independend of money or power
+* *direct* - every person diretly votes for the end result. Ideally not even in a political candidate but in the decision itself.
+* *accurate* - every vote has to be properly taken into account and the end-result is the correct outcome of all votes
+* *transparent* - every person can verify that his vote was properly accounted
+
+While aspects like `transparent` and `secret` seem contradictory with latest cryptography they can be combined.
+
+TODO explain how vote tokens are created for the people and how "mixer services" can help to create `anonymity` and allow `secret` votes.
