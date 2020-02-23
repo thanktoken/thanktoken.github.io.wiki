@@ -7,3 +7,7 @@ toc::[]
 
 .Merge
 image::https://thanktoken.github.io/img/Merge.svg["Merge", width="450", link=https://thanktoken.github.io/img/Merge.svg]
+
+A merge allows to combine the value of multiple link:ThankToken[]s into a new link:ThankToken[]. All merged tokens get invalidated (a link:ThankTransaction[transaction] is transfering it to the `target` of `0` what represents a trash bin) and a new token is created with an initial value cloes to but less than the sum of the current value of all merged tokens. In order to validate this easily, all tokens get connected in a ring-structure using a deterministic order.
+
+All tokens to be merged have to be owned by the same identity and all involved transactions have to be signed by the according public key.
