@@ -19,6 +19,7 @@ The identity service officers will do the following:
 ** last name (of birth)
 ** date of birth
 ** city of birth
+** TODO define another property that does not change during lifetime but is hard to get for a foreign person. (e.g. the hash of the DNA but it should be relativly easy to determine and not super-sensitive. So maybe the hash of the generified pattern of a finger- or toe-print)
 * This hash combined with the current timestamp and the link:ThankLocation#Region[region code]
 * This combination is signed with the private key of the identity service officer dedicated for the identification
 * The signed result is sent as request to the link:GlobalIdentityService[global identity service]
