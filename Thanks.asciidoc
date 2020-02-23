@@ -30,7 +30,7 @@ With the following parameters:
 * `token.header.timestamp` is the creation timestamp of the link:ThankToken[].
 * `age(token.header.timestamp)` is a function that determines the age of the token in days from its timestamp and the current date in UTC (stripping the date by truncating the time).
 * `txfee` is `0.00000001` (the minimum value that can be represented)
-* `token.transactions.size` is the number of transactions that has been performed on the token.
+* `token.transactions.size` is the number of transactions that have been performed on the token.
 
 If you want a metaphor for this you can think of a link:ThankToken[] as a coin that erodes so its value decreases over time. So after one year (365 days) a link:ThankToken[] with the initial amount of `1` Thanks is worth `0.83314661` Thanks.
 
