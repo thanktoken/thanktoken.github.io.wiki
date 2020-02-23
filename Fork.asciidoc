@@ -7,3 +7,7 @@ toc::[]
 
 .Fork
 image::https://thanktoken.github.io/img/Fork.svg["Fork", width="450", link=https://thanktoken.github.io/img/Fork.svg]
+
+A fork allows to split a valid link:ThankToken[] into multiple new link:ThankToken[]s. The original token that was split is invalidated (a link:ThankTransaction[transaction] is transfering it to the `target` of `0` what represents a trash bin). The sum of the initial values of all newly created tokens has to be close to but less than the current value of the token that has been split. In order to validate this easily, all the forked token and all new tokens get connected in a ring-structure using a deterministic order.
+
+A fork is the opposite operation to a link:Merge[].
