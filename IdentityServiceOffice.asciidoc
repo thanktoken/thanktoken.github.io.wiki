@@ -5,7 +5,7 @@ toc::[]
 
 = Identity Service Office
 
-In each participating link:ThankLocation#Region[region] an _identity service office_ has to be set up. It is run by at least three certified _identity service officers_. Each of them has a personal key pair and at the end of the certification their public key is signed and published accordingly on the link:IdentityDirectory[identity directory].
+In each participating link:ThankLocation#Region[region] an _identity service office_ has to be set up. It is run by at least three certified _identity service officers_. Each of them has a personal key pair and at the end of the certification their identity (containing a hash of their public key) is signed and published accordingly on the link:IdentityDirectory[identity directory].
 
 == Identification Grant
 Every _newcomer_ (a person that wants to join in) has to phyiscally meet with two identity service officers from his link:ThankLocation#Region[region]. He provides his public key signed with the according private key to the identity service officers and needs to show his identity card ("domestic passport"). Further he has to fill and sign a participation contract.
