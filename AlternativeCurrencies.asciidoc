@@ -15,6 +15,7 @@ This page tries to collect projects that aim for alternative currencies with foc
 * https://www.gleichgewichtsgeld.de/[Gleichgewichtsgeld] (https://www.gleichgewichtsgeld.de/wp-content/uploads/ggg/2017-05-15_GleichGewichtsGeld-Systematik.pdf[PDF])
 * http://www.informationsgeld.info/[Info-Money]
 * https://en.wikipedia.org/wiki/Modern_Monetary_Theory[Modern Monetary Theory]
+* https://en.wikipedia.org/wiki/Local_exchange_trading_system[Local Exchange Trading System] LETS (https://de.wikipedia.org/wiki/Tauschkreis[Tauschkreis])
 
 == Currencies
 
@@ -25,17 +26,33 @@ Features:
 Aspects:
 🪪 Identification
 📉 Demurrage in % per year (p.a.)
+📈 Basic income in currency unit per month
+✅ special positive aspects (pros)
 
 === Global
 
-* 🚀🆓 https://palai.org/[Palai] 📉1.875 %, 🪪email+SMS
-* 🚀🆓 https://gradido.net/[Gradido] 📉50%, 🪪email
-* 🚧 https://credere.eu/[Credere] 📉11.46% 🪪?+💰(100€/year)
-* 🚀 https://mannabase.com/[mannabase] 📉? 🪪human passport, Ethereum account
-* https://freecoin.dyne.org/[FreeCoin]
+* 🚀🆓 https://palai.org/[Palai] 📉1.875 % 📈🪪email+SMS(unreliable) ✅easy
+* 🚀🆓 https://gradido.net/[Gradido] 📉50% 📈1000, 🪪email ✅active community
+* 🚧 https://credere.eu/[Credere] 📉11.46% 📈1000, 🪪?+💰(100€/year)
+* 🚀🌐 https://mannabase.com/[mannabase] 📉? 📈? 🪪human passport+Ethereum account(complex)
+* 🚧🆓🌐 https://thanktoken.github.io/[thanktoken] 📉16.69% 📈960 🪪personal identification, key-pair
+* 🚀?🌐https://fair-coin.org/[FairCoin]
+* 🚧🆓🌐 https://freecoin.dyne.org/[FreeCoin] (Dyne) 
 
 === Regional
 
+* 🇦🇹🪦 https://en.wikipedia.org/wiki/W%C3%B6rgl#The_W%C3%B6rgl_Experiment[Wörgler Schilling] (https://de.wikipedia.org/wiki/W%C3%B6rgler_Schwundgeld[German])
 * 🇮🇹🚀 https://www.sardexpay.net/[Sardex]
 * 🇩🇪🚀 https://www.chiemgauer.info/[Chiemgauer]
+* 🇨🇭🚀 https://www.wir.ch[WIR]
+* 🇨🇭🚀 https://www.netzbon.ch/[NetBon]
+* 🇫🇷🚀 https://www.euskalmoneta.org/[Eusko]
+* 🇫🇷🚀 https://www.lagonette.org/[La Gonnette]
+* 🇫🇷🚀 https://monnaie-leman.org/[Le Léman]
+* 🇧🇪🪦 https://letalent.be/[Le Talent]
+* 🇬🇧🇺🇸🚀 https://en.wikipedia.org/wiki/Time-based_currency[Time Dollar]
+* 🇬🇧🚀 https://brixtonpound.org/[Prixton Pound]
+* 🇬🇧🚀 https://en.wikipedia.org/wiki/Stroud_pound[Strout Pound]
 * 🇬🇧🪦 https://en.wikipedia.org/wiki/Bristol_pound[Bristol Pound]
+* 🇬🇧🪦 https://www.thelewespound.org/[Lewes Pound]
+* 🇬🇧🪦 https://en.wikipedia.org/wiki/Totnes_pound[Totnes Pound]
