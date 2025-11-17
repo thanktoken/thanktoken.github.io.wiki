@@ -1,0 +1,41 @@
+:toc: macro
+toc::[]
+:idprefix:
+:idseparator: -
+
+= Alternative Currencies
+
+This page tries to collect projects that aim for alternative currencies with focus on fairness and sustainability rather than profit and egoism.
+
+== Concepts
+
+* https://en.wikipedia.org/wiki/Universal_basic_income[Universal Basic Income] (https://de.wikipedia.org/wiki/Bedingungsloses_Grundeinkommen[Bedingungsloses Grundeinkommen])
+* https://en.wikipedia.org/wiki/Demurrage_currency[Demurrage] (https://de.wikipedia.org/wiki/Freiwirtschaft#Freigeld_(Geldreform)[Freigeld])
+* https://en.wikipedia.org/wiki/Full-reserve_banking[Full-Reserve Banking] (https://de.wikipedia.org/wiki/Vollgeld-System[Vollgeld])
+* https://www.gleichgewichtsgeld.de/[Gleichgewichtsgeld] (https://www.gleichgewichtsgeld.de/wp-content/uploads/ggg/2017-05-15_GleichGewichtsGeld-Systematik.pdf[PDF])
+* http://www.informationsgeld.info/[Info-Money]
+* https://en.wikipedia.org/wiki/Modern_Monetary_Theory[Modern Monetary Theory]
+
+== Currencies
+
+Status: 🚧 under construction, 🥕 beta, 🚀 ready, 🪦 terminated
+Features: 
+🆓 Free (no costs in $/€/£/¥/...)
+🌐 distributed/decentralized
+Aspects:
+🪪 Identification
+📉 Demurrage in % per year (p.a.)
+
+=== Global
+
+* 🚀🆓 https://palai.org/[Palai] 📉1.875 %, 🪪email+SMS
+* 🚀🆓 https://gradido.net/[Gradido] 📉50%, 🪪email
+* 🚧 https://credere.eu/[Credere] 📉11.46% 🪪?+💰(100€/year)
+* 🚀 https://mannabase.com/[mannabase] 📉? 🪪human passport, Ethereum account
+* https://freecoin.dyne.org/[FreeCoin]
+
+=== Regional
+
+* 🇮🇹🚀 https://www.sardexpay.net/[Sardex]
+* 🇩🇪🚀 https://www.chiemgauer.info/[Chiemgauer]
+* 🇬🇧🪦 https://en.wikipedia.org/wiki/Bristol_pound[Bristol Pound]
