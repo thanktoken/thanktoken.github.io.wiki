@@ -33,9 +33,9 @@ Aspects:
 
 === Global
 
-* 🚀🆓 https://palai.org/[Palai] 📉1.875 % 📈🪪email+SMS(unreliable) ✅easy
-* 🚀🆓 https://gradido.net/[Gradido] 📉50% 📈1000, 🪪email ✅active community
-* 🚧 https://credere.eu/[Credere] 📉11.46% 📈1000, 🪪?+💰(100€/year)
+* 🚀🆓 https://palai.org/[Palai] 📉1.875 % 📈10000 🪪email+SMS(unreliable) ✅easy
+* 🚀🆓 https://gradido.net/[Gradido] 📉50% 📈1000 🪪email ✅active community
+* 🚧 https://credere.eu/[Credere] 📉11.46% 📈1000 🪪?+💰(100€/year)
 * 🚀🌐 https://mannabase.com/[mannabase] 📉? 📈? 🪪human passport+Ethereum account(complex)
 * 🚧🆓🌐 https://thanktoken.github.io/[thanktoken] 📉16.69% 📈960 🪪personal identification, key-pair
 * 🚀?🌐https://fair-coin.org/[FairCoin]
