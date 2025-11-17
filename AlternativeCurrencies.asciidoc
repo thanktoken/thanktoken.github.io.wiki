@@ -43,13 +43,20 @@ Aspects:
 
 * 🇦🇹🪦 https://en.wikipedia.org/wiki/W%C3%B6rgl#The_W%C3%B6rgl_Experiment[Wörgler Schilling] (https://de.wikipedia.org/wiki/W%C3%B6rgler_Schwundgeld[German])
 * 🇮🇹🚀 https://www.sardexpay.net/[Sardex]
+* 🇩🇪🪦 https://en.wikipedia.org/wiki/W%C3%A4ra[Wära] (https://de.wikipedia.org/wiki/W%C3%A4ra[German])
 * 🇩🇪🚀 https://www.chiemgauer.info/[Chiemgauer]
+* 🇩🇪🚀 http://www.donau-taler.de/[Donau Taler]
+* 🇩🇪🪦 https://elbtaler.de/[Elbtaler]
+* 🇩🇪🚀 https://www.regionalgeldfreising.de/[Bärling]
+* 🇩🇪🚀 https://hallertauer-regional.de/[Hallertauer]
+* 🇩🇪🚀 http://lausitzer.net/[Lausitzer]
 * 🇨🇭🚀 https://www.wir.ch[WIR]
 * 🇨🇭🚀 https://www.netzbon.ch/[NetBon]
 * 🇫🇷🚀 https://www.euskalmoneta.org/[Eusko]
 * 🇫🇷🚀 https://www.lagonette.org/[La Gonnette]
 * 🇫🇷🚀 https://monnaie-leman.org/[Le Léman]
 * 🇧🇪🪦 https://letalent.be/[Le Talent]
+* 🇧🇷🚀 https://en.wikipedia.org/wiki/Banco_Palmas[Palmas]
 * 🇬🇧🇺🇸🚀 https://en.wikipedia.org/wiki/Time-based_currency[Time Dollar]
 * 🇬🇧🚀 https://brixtonpound.org/[Prixton Pound]
 * 🇬🇧🚀 https://en.wikipedia.org/wiki/Stroud_pound[Strout Pound]
