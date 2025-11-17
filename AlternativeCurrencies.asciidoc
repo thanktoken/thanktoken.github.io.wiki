@@ -20,9 +20,11 @@ This page tries to collect projects that aim for alternative currencies with foc
 == Currencies
 
 Status: 🚧 under construction, 🥕 beta, 🚀 ready, 🪦 terminated
+
 Features: 
 🆓 Free (no costs in $/€/£/¥/...)
 🌐 distributed/decentralized
+
 Aspects:
 🪪 Identification
 📉 Demurrage in % per year (p.a.)
