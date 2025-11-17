@@ -38,7 +38,7 @@ Aspects:
 * 🚧 https://credere.eu/[Credere] 📉11.46% 📈1000 🪪?+💰(100€/year)
 * 🚀🌐 https://mannabase.com/[mannabase] 📉? 📈? 🪪human passport+Ethereum account(complex)
 * 🚧🆓🌐 https://thanktoken.github.io/[thanktoken] 📉16.69% 📈960 🪪personal identification, key-pair
-* 🚀?🌐https://fair-coin.org/[FairCoin]
+* 🚀?🌐 https://fair-coin.org/[FairCoin]
 * 🚧🆓🌐 https://freecoin.dyne.org/[FreeCoin] (Dyne) 
 
 === Regional
